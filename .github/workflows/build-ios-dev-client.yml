@@ -1,0 +1,66 @@
+name: Build iOS Custom Dev Client (Unsigned IPA for Windows Free Sideload)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'package.json'
+      - 'app.json'
+      - 'modules/**'
+      - '.github/workflows/build-ios-dev-client.yml'
+
+jobs:
+  build-unsigned-ios:
+    name: Free macOS Runner -> Unsigned Dev Client IPA
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Expo Prebuild iOS native project
+        run: npx expo prebuild --platform ios --clean
+
+      - name: Install CocoaPods
+        working-directory: ios
+        run: pod install
+
+      - name: Build Unsigned Release/Dev-Client .app via xcodebuild
+        working-directory: ios
+        run: |
+          WORKSPACE=$(ls -d *.xcworkspace | head -n 1)
+          SCHEME="${WORKSPACE%.xcworkspace}"
+          xcodebuild \
+            -workspace "$WORKSPACE" \
+            -scheme "$SCHEME" \
+            -configuration Debug \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Package Unsigned .ipa for Sideloadly / SideStore on Windows
+        run: |
+          mkdir -p Payload
+          APP_PATH=$(find ios/build/Build/Products/Debug-iphoneos -name "*.app" | head -n 1)
+          cp -R "$APP_PATH" Payload/
+          zip -qry FrameMate-DevClient-Unsigned.ipa Payload
+
+      - name: Upload Unsigned .ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FrameMate-iOS-Unsigned-IPA
+          path: FrameMate-DevClient-Unsigned.ipa
+          retention-days: 14

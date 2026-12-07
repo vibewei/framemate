@@ -1,23 +1,54 @@
 {
   "expo": {
-    "name": "framemate",
+    "name": "FrameMate 拍搭",
     "slug": "framemate",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "com.indie.framemate",
+      "infoPlist": {
+        "NSCameraUsageDescription": "拍搭需要使用摄像头为你提供实时构图导拍、叠图对齐与高清拍照。",
+        "NSPhotoLibraryUsageDescription": "拍搭需要访问相册以导入同款参考图并在拍后与实拍成片做对比。",
+        "NSPhotoLibraryAddUsageDescription": "拍搭需要将拍摄的高清纯净照片直接保存到你的系统相册。"
+      }
     },
     "android": {
+      "package": "com.indie.framemate",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#111111",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false
     },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "拍搭需要使用摄像头为你提供实时构图导拍、叠图对齐与高清拍照。",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "拍搭需要访问相册以导入同款参考图。"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "拍搭需要读取和保存照片到系统相册以防丢失。",
+          "savePhotosPermission": "拍搭需要将高清照片直接保存到你的系统相册。"
+        }
+      ],
+      "expo-sharing"
+    ],
     "web": {
       "favicon": "./assets/favicon.png"
     }
