@@ -42,3 +42,6 @@ yarn-error.*
 *.ipa
 Payload/
 .expo-verify/
+
+# test coverage reports
+coverage/
