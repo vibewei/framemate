@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FrameMate 拍搭 — 全模块 42 张高保真 UI 效果图总览图谱 (V4.0)</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .lg-pill {
+      background: linear-gradient(145deg, rgba(255,255,255,0.34) 0%, rgba(255,255,255,0.18) 100%);
+      backdrop-filter: blur(20px) saturate(165%);
+      -webkit-backdrop-filter: blur(20px) saturate(165%);
+      border: 1px solid rgba(255,255,255,0.54);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15), inset 0 1px 1px rgba(255,255,255,0.75);
+    }
+    .lg-dock {
+      background: linear-gradient(160deg, rgba(255,255,255,0.30) 0%, rgba(255,255,255,0.16) 100%);
+      backdrop-filter: blur(26px) saturate(175%);
+      -webkit-backdrop-filter: blur(26px) saturate(175%);
+      border: 1px solid rgba(255,255,255,0.50);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.18), inset 0 1px 1.5px rgba(255,255,255,0.70);
+    }
+    .lg-sheet {
+      background: linear-gradient(180deg, rgba(255,255,255,0.50) 0%, rgba(242,247,255,0.34) 100%);
+      backdrop-filter: blur(30px) saturate(180%);
+      -webkit-backdrop-filter: blur(30px) saturate(180%);
+      border: 1px solid rgba(255,255,255,0.66);
+      box-shadow: 0 -6px 24px rgba(0,0,0,0.18), inset 0 1.5px 2px rgba(255,255,255,0.88);
+    }
+    .lg-page {
+      background: linear-gradient(180deg, rgba(248,250,252,0.86) 0%, rgba(226,232,240,0.80) 100%);
+      backdrop-filter: blur(34px) saturate(180%);
+      -webkit-backdrop-filter: blur(34px) saturate(180%);
+      color: #0F172A;
+    }
+    .lg-card-light {
+      background: rgba(255,255,255,0.72);
+      border: 1px solid rgba(255,255,255,0.92);
+      box-shadow: 0 3px 10px rgba(15,23,42,0.06);
+    }
+    .lg-pearl {
+      background: rgba(255,255,255,0.93);
+      color: #0F172A;
+      border: 1px solid #FFFFFF;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.14), inset 0 1px 1px #FFFFFF;
+    }
+    .lg-jade {
+      background: linear-gradient(145deg, rgba(52,211,153,0.52) 0%, rgba(16,185,129,0.34) 100%);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(167,243,208,0.92);
+      box-shadow: 0 4px 14px rgba(16,185,129,0.25), inset 0 1px 1px rgba(255,255,255,0.80);
+    }
+    .lg-amber {
+      background: linear-gradient(145deg, rgba(251,191,36,0.52) 0%, rgba(245,158,11,0.34) 100%);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(253,230,138,0.92);
+    }
+    .lg-rose {
+      background: linear-gradient(145deg, rgba(251,113,133,0.52) 0%, rgba(225,29,72,0.34) 100%);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(254,205,211,0.88);
+    }
+    .lg-matte {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(16px) saturate(140%);
+      -webkit-backdrop-filter: blur(16px) saturate(140%);
+    }
+    .gts { text-shadow: 0 1px 3px rgba(0,0,0,0.38); }
+
+    @keyframes zebraSlide {
+      0% { background-position: 0 0; }
+      100% { background-position: 20px 20px; }
+    }
+    .zebra-bg {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(255,255,255,0.86) 0px,
+        rgba(255,255,255,0.86) 3px,
+        rgba(244,63,94,0.62) 3px,
+        rgba(244,63,94,0.62) 6px
+      );
+      background-size: 20px 20px;
+      animation: zebraSlide 1.2s linear infinite;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-3 sm:p-5 m-0 select-none">
+  <div class="max-w-[1640px] mx-auto space-y-5">
+
+    <!-- Header & Filters -->
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3 shadow-sm">
+      <div class="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-3">
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-500/15 text-sky-600 border border-sky-500/30">终极详尽版 V4.0 · 8 大业务泳道 · 共 42 张界面画板</span>
+            <h1 class="text-base sm:text-lg font-bold text-[var(--foreground)]">FrameMate 拍搭 — 白色透明液态玻璃 UI 全产品图谱</h1>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-1">
+            已全量覆盖：启动与新手蒙版(4) · 全题材导拍与AF/AE分离/连拍/夜拍手势(8) · <b>◎实况照片拍摄与15帧选封面/长曝光(5)</b> · 网图抠线与配方(5) · 自拍套件(3) · PRO拨盘与色温胶片(4) · <b>完整内置相册/EXIF复刻/连拍挑片/光学边框(7)</b> · <b>一级设置主页与全部二级设置子页(6)</b>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btnLight" onclick="toggleDaylight()" class="px-3 py-1.5 rounded-xl text-xs font-bold border border-[var(--border)] bg-[var(--background)]">
+            ☀️ 背景光线: 明快日光
+          </button>
+          <button id="btnRed" onclick="toggleRedline()" class="px-3 py-1.5 rounded-xl text-xs font-bold border border-[var(--border)] bg-[var(--background)]">
+            📐 5区尺寸红线: 关
+          </button>
+          <button id="btnScale" onclick="toggleZoomScale()" class="px-3 py-1.5 rounded-xl text-xs font-bold border border-[var(--border)] bg-[var(--background)]">
+            🔍 画板尺寸: 紧凑全景
+          </button>
+        </div>
+      </div>
+
+      <div id="groupFilterBar" class="flex gap-2 overflow-x-auto no-scrollbar pt-2 border-t border-[var(--border)]"></div>
+    </div>
+
+    <!-- All 42 Artboards Swimlanes -->
+    <div id="atlasContainer" class="space-y-9 pb-12"></div>
+
+  </div>
+
+  <!-- 1:1 Inspector Modal -->
+  <div id="detailModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4" style="background:rgba(0,0,0,0.74);backdrop-filter:blur(8px);" onclick="closeModal()">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-3xl max-w-4xl w-full max-h-[92vh] overflow-y-auto p-5 grid grid-cols-1 md:grid-cols-12 gap-6 items-center shadow-2xl" onclick="event.stopPropagation()">
+      <div class="md:col-span-6 flex justify-center" id="modalPhoneHost"></div>
+      <div class="md:col-span-6 space-y-4">
+        <div class="flex items-start justify-between gap-2 border-b border-[var(--border)] pb-3">
+          <div>
+            <span id="modalCode" class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-[var(--background)] border border-[var(--border)]">A1</span>
+            <h2 id="modalTitle" class="text-base font-bold mt-1.5">界面标题</h2>
+          </div>
+          <button onclick="closeModal()" class="px-3 py-1 rounded-xl text-xs font-bold border border-[var(--border)] bg-[var(--background)]">关闭 ✕</button>
+        </div>
+        <div>
+          <div class="text-xs font-bold text-[var(--muted-foreground)] mb-1.5">本页交互细节与视觉组件标准：</div>
+          <ul id="modalSpecs" class="space-y-2 text-xs text-[var(--foreground)] leading-relaxed list-disc pl-4"></ul>
+        </div>
+        <div class="p-3 rounded-2xl bg-[var(--background)] border border-[var(--border)] text-xs space-y-1">
+          <div class="font-bold">核心玻璃材质与组件令牌：</div>
+          <div id="modalTokens" class="font-mono text-[var(--muted-foreground)]"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const GROUPS = [
+      { id: 'all', title: '全部 42 张总览' },
+      { id: 'A', title: '1. 启动、权限与新手引导 (4)' },
+      { id: 'B', title: '2. 导拍全题材与AF/AE/连拍/夜拍手势 (8)' },
+      { id: 'C', title: '3. ◎ 实况照片 Live Photo 全链路 (5)' },
+      { id: 'D', title: '4. 参考网图抠线、配方与帮拍锁 (5)' },
+      { id: 'E', title: '5. 自拍柔光环、手势与语音导航 (3)' },
+      { id: 'F', title: '6. PRO 直方图、光学拨盘与胶片色 (4)' },
+      { id: 'G', title: '7. 内置相册、EXIF复刻、连拍挑片与水印 (7)' },
+      { id: 'H', title: '8. 快捷托盘、横拍旋转与 4 屏完整设置页 (6)' }
+    ];
+
+    const SCREENS = [
+      // 1. GROUP A (4)
+      { code: 'A1', group: 'A', kind: 'splash', title: '冰晶极光品牌启动页', tokens: 'Aurora Backdrop · lg-sheet Aperture Logo', specs: ['冷启动 <0.8s 极光流体毛玻璃底色，中央悬浮双环透明水晶光圈标志。', '无广告、免注册登录，直接切入实时相机取景。'] },
+      { code: 'A2', group: 'A', kind: 'perm_ask', title: '首次相机与相册双权限玻璃引导页', tokens: 'lg-sheet · lg-pearl Primary CTA', specs: ['清晰解释「摄像头（构图导拍与高清直出）」与「系统相册（导入参考图与防丢直存）」用途。', '显著标注 100% 手机本地离线处理、零云端上传。'] },
+      { code: 'A3', group: 'A', kind: 'coach_marks', title: '首次进入 3 步聚光灯新手交互指引', tokens: 'Spotlight Cutout · Floating Glass Coach Bubble', specs: ['首次进入取景器提供可一键跳过的 3 步半透明聚光灯指引：① 顶部切换 AI 增强/纯工具与 ◎实况；② 导入网图自动匹配画幅叠拍；③ 开启帮拍防误触锁定递给朋友。'] },
+      { code: 'A4', group: 'A', kind: 'perm_denied_thermal', title: '权限被拒恢复卡 & 夏季高温降帧轻提示', tokens: 'lg-rose Thermal Toast · Settings Jump Card', specs: ['顶部演示机身温度升高时的非阻塞冰粉玻璃横幅（自动降帧至零耗电纯工具态）。', '中部演示权限被拒后的一键跳转 iOS 系统设置玻璃恢复卡。'] },
+
+      // 2. GROUP B (8)
+      { code: 'B1', group: 'B', kind: 'coach_portrait_idle', title: '人像导拍 · 未对齐几何箭头引导态', tokens: 'lg-pill · ◎实况常驻 · AUTO 2x', specs: ['顶栏常驻「✨AI增强 · ◎实况 · 4:3 · ⌄托盘 · ⚙️设置」五枚核心冰晶胶囊。', '未对齐时显示冰白人体轮廓、防切脚踝底线及「↓ 蹲低并微仰 +5° 显腿长」胶囊。'] },
+      { code: 'B2', group: 'B', kind: 'coach_portrait_aligned', title: '人像导拍 · 对准变翡翠绿 + 防眨眼抓拍', tokens: 'lg-jade · #6EE7B7 Contour · Anti-Blink Ring', specs: ['水平归零且姿态对齐持续 0.6s 后：轮廓线、水平仪、提示条与底部水晶快门双环同步化为翡翠冰透绿，触发防眨眼微笑自动抓拍。'] },
+      { code: 'B3', group: 'B', kind: 'coach_arch', title: '风光建筑 · 动态仰拍透视线 + 天空 EV 救场', tokens: '2-Point Perspective SVG · -0.5 EV Pearl Rescue', specs: ['随陀螺仪 +16° 仰角动态绘制建筑双点透视汇聚线与中央对称轴；天空高光逼近死白时就近弹出「一键 -0.5 EV」救场丸。'] },
+      { code: 'B4', group: 'B', kind: 'coach_food_90', title: '美食静物 · 90° 桌面俯拍双十字准星', tokens: 'Dual Flat-Lay Crosshair · 🔒微距锁 Active', specs: ['手机平放朝下自动变形为中央双十字重力准星，重合即变翡翠绿并微震动；自动锁死 2x 与物理微距锁防跳镜头。'] },
+      { code: 'B5', group: 'B', kind: 'coach_food_45', title: '美食静物 · -45° 黄金立体食欲角吸附', tokens: 'Right Edge Pitch Scale -45° Snap', specs: ['侧边浮现冰晶俯仰角刻度条，在 -45° 美食立体角设磁吸变绿槽位，配椭圆餐盘立体构图框。'] },
+      { code: 'B6', group: 'B', kind: 'coach_pet_macro', title: '宠物与花卉微距 · 低机位追踪 & 局部峰值', tokens: 'Pet Eye Box · Auto Local Focus Peaking', specs: ['拍猫狗提示放低至视线齐平并在看镜头瞬间高速抓拍；拍花卉靠近时自动唤醒局部翠绿峰值描边确认花蕊合焦。'] },
+      { code: 'B7', group: 'B', kind: 'gesture_af_ae_split', title: '专业触控手势 ①：AF对焦框与AE测光圆分离双环', tokens: 'Jade AF Square + Pearl AE Sun Circle + AE/AF Lock', specs: ['复刻专业相机灵魂手势：单指点击后可将「翠绿 □ AF 对焦框（锁眼睛）」与「珠光白 ☀️ AE 测光圆（测暗部逆光人脸）」拖开分离独立控制，长按锁死 AE/AF！'] },
+      { code: 'B8', group: 'B', kind: 'gesture_zoom_burst_night', title: '专业手势 ②：双指弧形变焦盘 + 高速连拍 + 夜间防抖环', tokens: 'Arc Zoom Dial · Burst Counter [18] · Night 1.5s Cross', specs: ['一屏汇总三项高频实拍反馈：① 双指捏合展开带「2.5x无损上限线」的弧形变焦刻度盘；② 左滑/长按快门触发高速连拍胶卷计数器「连拍 18 张」；③ 暗光自动激活「🌙 1.5s 夜间手持防抖对齐环」。'] },
+
+      // 3. GROUP C: LIVE PHOTO SUITE (5)
+      { code: 'C1', group: 'C', kind: 'live_toggle_menu', title: '◎ 实况照片 (Live Photo) 顶部三态切换胶囊', tokens: ' concentric Live Icon · 开启 / 自动 / 关闭', specs: ['点击顶栏「◎」实况同心圆胶囊，展开「◎ 实况开启 · ◎A 实况自动 · ⊘ 实况关闭」三态冰晶浮层，支持默认记忆。'] },
+      { code: 'C2', group: 'C', kind: 'live_capturing', title: '◎ 实况照片采集中动态端稳提示态', tokens: 'lg-amber Pulsing LIVE Pill · 3.0s Clip Buffer', specs: ['开启实况按下快门瞬间：顶部亮起柔和琥珀光晕胶囊「● LIVE 采集中 · 请端稳保持 1.5s」，防止用户按完立刻甩手导致实况尾帧糊片！'] },
+      { code: 'C3', group: 'C', kind: 'live_playback_preview', title: '相册内实况照片长按动态音画回放态', tokens: 'Haptic Live Playback · Mute Audio Toggle', specs: ['在内置相册大图页长按任意带「◎ 实况」徽标的照片，触发 Taptic 柔和脉冲并全帧率回放前后 3 秒动态瞬间与现场环境音（左上角可一键静音实况音频）。'] },
+      { code: 'C4', group: 'C', kind: 'live_keyframe_picker', title: '实况编辑 ①：15 帧时间轴「重选未闭眼最佳封面帧」', tokens: '15-Frame Scrubber · AI Best-Eye Dot · 设为主要照片', specs: ['拯救抓拍眨眼神器：底部展开前后 3 秒 15 帧缩略时间轴（绿点自动标记全员睁眼且清晰度最高的推荐帧），滑动白玻璃取景框点击「设为主要照片」即刻更新封面！'] },
+      { code: 'C5', group: 'C', kind: 'live_effects_longexp', title: '实况编辑 ②：实况 / 循环 / 来回 / 丝绸长曝光四特效', tokens: '4 Live Effect Cards · Handheld Waterfall/Traffic Silk', specs: ['无需三脚架与减光镜：一键将实况照片切换为「◎ 实况原片 · ↻ 无限循环 · ⇄ 来回魔性动图 · 〰️ 丝绸长曝光（把瀑布流水、夜晚车流化为丝滑慢门大片）」！'] },
+
+      // 4. GROUP D: REFERENCE & RECIPES (5)
+      { code: 'D1', group: 'D', kind: 'ref_library_drawer', title: '全题材 12 套内置构图库与收藏抽屉', tokens: 'lg-sheet · 5 Category Pills · Vector Cards', specs: ['不遮挡核心取景窗的底部半透明白磨砂抽屉，按人像/风光建筑/美食/宠物/我的收藏分类，置顶「+ 导入相册网图叠拍」。'] },
+      { code: 'D2', group: 'D', kind: 'ref_tuner_workbench', title: '网图导入 · 防拉伸白磨砂遮幅与三态抠线工作台', tokens: '1:1 Frosted Matte · 主体轮廓/建筑结构线/洋葱皮', specs: ['自动识别网图比例并收窄超取景框白磨砂遮幅（100% 零拉伸变形），提供三态轮廓切换、线条疏密/透明度滑条、镜像翻转与双指缩放复位。'] },
+      { code: 'D3', group: 'D', kind: 'recipe_save_modal', title: '「★ 存为我的机位配方」自动打包命名弹窗', tokens: 'Centered Glass Dialog · Telemetry Chips', specs: ['一键将当前提取的轮廓线、物理焦段(2x)、机位俯仰角(+5°)、画幅比例(4:3)与胶片滤镜打包命名为个人可复用配方。'] },
+      { code: 'D4', group: 'D', kind: 'friend_lock', title: '「🤝 帮拍防误触锁定」极简朋友瞄准界面', tokens: 'Foolproof Jade Bullseye · Frozen HUD · 1.5s Unlock', specs: ['递给朋友前锁死全部参数并隐藏无关按钮，只留中央大号变绿瞄准镜与长按 1.5s 防误触解锁条。'] },
+      { code: 'D5', group: 'D', kind: 'recipe_backup_manage', title: '个人机位配方收藏夹管理 & JSON 导出恢复页', tokens: 'Batch JSON Export/Import · AirDrop / Files Share', specs: ['支持长按重命名/排序/删除个人配方，并可一键导出 `.json` 备份到 iPhone「文件」或分享给好友拍同款，彻底免疫 7 天自签重装。'] },
+
+      // 5. GROUP E: SELFIE SUITE (3)
+      { code: 'E1', group: 'E', kind: 'selfie_front_ring', title: '前置自拍 · 三色温冰透柔光环 + 灵动岛眼神点', tokens: '22pt Soft Light Ring · Gaze Pulse Dot', specs: ['磨砂导光板级三色温（冷白冰透/暖阳奶油/蜜桃柔粉）屏幕补光环 + 灵动岛正下方视线防飘呼吸光点。'] },
+      { code: 'E2', group: 'E', kind: 'selfie_palm_countdown', title: '自拍隔空举手掌 ✋ 识别 -> 80pt 大字倒计时', tokens: 'Palm Jade Box · 80pt Crystal Countdown', specs: ['远距离架机位自拍：识别手掌后亮起翡翠确认框并启动 3 秒大字倒计时，从容放下手摆好姿势（同样支持同时录制 ◎实况）。'] },
+      { code: 'E3', group: 'E', kind: 'selfie_rear_voice', title: '后置主摄高清盲拍态 · 离线语音构图声波卡', tokens: 'Offline TTS Waveform Card', specs: ['用画质最好的后置主摄自拍看不见屏幕时，自动通过离线语音实时播报偏移方向与合焦倒计时。'] },
+
+      // 6. GROUP F: PRO & FILM (4)
+      { code: 'F1', group: 'F', kind: 'pro_full_monitor', title: 'PRO 全监看主视图 (RGB直方图 + 斑马纹 + 四色峰值)', tokens: 'Pre-Filter RGB/Luma Histogram · 95% Zebra', specs: ['右上角高透白玻璃直方图支持一键切换「LUMA 亮度 ⇄ RGB 三通道」（始终读取胶片滤镜前的传感器真实曝光），同步显示斑马纹与四色峰值开关。'] },
+      { code: 'F2', group: 'F', kind: 'pro_dial_ruler', title: 'PRO 手动对焦 MF 刻度尺 + 2.5x 峰值放大镜圆窗', tokens: 'Glass Tick Ruler · 2.5x Center Focus Loupe', specs: ['拨动底部冰晶 MF 对焦距离刻度尺时，画面中央自动浮现「2.5x 局部峰值合焦放大圆窗」，松手 0.7s 自动淡出。'] },
+      { code: 'F3', group: 'F', kind: 'pro_wb_exposure_dial', title: 'PRO 曝光三要素与白平衡色温 K 值拨盘', tokens: 'ISO / Shutter / WB Presets (☀️☁️💡) + Kelvin Ruler', specs: ['支持独立切换 ISO (50~3200)、快门速度 (1/8000s~1s) 与白平衡（含日光/阴天/钨丝灯/荧光灯快捷图标 + 2800K~7500K 连续色温尺）。'] },
+      { code: 'F4', group: 'F', kind: 'pro_film_drawer', title: '6 款全题材零磨皮光学胶片色卡 + 浓度滑尺', tokens: '6 Film Glass Cards · 0~100% Intensity Bar', specs: ['6 款覆盖人像/风光/美食/街拍/建筑黑白的光学色彩矩阵色卡，配 0~100% 浓度滑杆，保留真实皮肤纹理绝不假脸磨皮。'] },
+
+      // 7. GROUP G: BUILT-IN ALBUM & POST WORKFLOW (7)
+      { code: 'G1', group: 'G', kind: 'album_grid_home', title: '内置相册 ①：分类照片墙总览 (全部/◎实况/同款/★收藏)', tokens: 'lg-page Light Glass · 3-Col Grid · LIVE/Recipe Badges', specs: ['从取景器左下角或相册入口进入完整内置相册墙（连接系统相册最新成片）：顶部提供「全部 · ◎实况 · 同款打卡 · ★收藏 · 连拍簇」筛选胶囊，缩略图清晰标注 ◎LIVE 与机位配方角标。'] },
+      { code: 'G2', group: 'G', kind: 'album_batch_select', title: '内置相册 ②：多选批量管理与系统分享栏', tokens: 'Multi-Select Checkmarks · Floating Batch Action Bar', specs: ['点击右上角「选择」进入批量勾选态：底部悬浮冰晶操作栏支持一键批量系统分享（AirDrop/小红书）、批量加星收藏、批量套用光学边框或移入最近删除。'] },
+      { code: 'G3', group: 'G', kind: 'album_photo_viewer', title: '内置相册 ③：单张大图沉浸检视页 (48MP缩放 + 五键操作坞)', tokens: 'Full-Resolution Pinch Viewer · 5-Action Glass Dock', specs: ['支持双指无级放大核对 48MP 合焦细节，左上角显示「◎ 实况 · HEIF 48MP」徽标，底部悬浮五键冰晶坞：「同款比对 · 实况选帧 · 光学边框 · 详情↑ · 分享」。'] },
+      { code: 'G4', group: 'G', kind: 'album_exif_recreate', title: '内置相册 ④：上滑「光学档案 EXIF & 一键复刻同机位」页', tokens: 'EXIF Lens Spec Card · Mini Map · 一键复刻此机位 CTA', specs: ['在大图页上滑拉出完整光学档案：展示三通道直方图、iPhone 物理镜头参数（24mm f/1.78 · ISO 64 · 1/1200s）、GPS 打卡地图卡片，以及杀手级按钮「✨ 套用此照片焦段与倾角再拍一张」！'] },
+      { code: 'G5', group: 'G', kind: 'album_burst_picker', title: '内置相册 ⑤：高速连拍优选挑片页 (AI 绿点推荐最佳睁眼帧)', tokens: '18-Shot Burst Carousel · AI Smart Pick Badge', specs: ['打开一组 18 张高速连拍照片簇：系统离线自动为表情最自然、双眼全睁且无运动模糊的 2 张打上「✨ 最佳推荐小绿点」，支持一键「仅保留所选 2 张并清理其余 16 张废片」！'] },
+      { code: 'G6', group: 'G', kind: 'post_compare_dual', title: '内置相册 ⑥：同款对齐检视（左右并排 ⇄ 滑杆擦除双模式）', tokens: 'Side-by-Side / Wipe Handle · ±4° Auto-Straighten Tag', specs: ['支持在「左右双屏并排」与「中间冰晶把手滑动擦除叠影」间一键切换核对参考网图与实拍图，底部展示 ±4° 自动地平线扶正微调记录。'] },
+      { code: 'G7', group: 'G', kind: 'album_watermark_frame', title: '内置相册 ⑦：极简光学参数打卡边框水印预览页', tokens: 'Frosted Glass Frame / Classic White Optical Border', specs: ['成片导出社交平台前的点睛小工具：支持一键套用「极简纯白光学铭牌白边」或「冰晶磨砂透明参数底栏」（自动读取真实 EXIF 印上焦段、光圈、快门、ISO 与拍摄时间，不损原片另存新图）。'] },
+
+      // 8. GROUP H: TRAY, LANDSCAPE & 4 FULL SETTINGS SCREENS (6)
+      { code: 'H1', group: 'H', kind: 'top_quick_tray', title: '顶部 `⌄` 快捷控制玻璃托盘展开态', tokens: 'Top Dropdown lg-sheet · Grids/Spiral/Flash/Timer/Live/EV', specs: ['下拉一站式快调中频参数：6 种构图网格（点黄金螺旋 4 向翻转）、闪光灯、倒计时、◎实况、水平仪、48MP 像素档位与 EV 曝光滑条。'] },
+      { code: 'H2', group: 'H', kind: 'landscape_90_rotated', title: '横握手机 90° 拍风光无闪屏图标原地旋转态', tokens: '90° In-Place Spring Icon Pivot', specs: ['横握拍山海建筑时屏幕绝不黑屏翻转，所有玻璃胶囊图标与焦段读数原地 90° 弹簧旋转，水平仪无缝对齐横向天际线。'] },
+      { code: 'H3', group: 'H', kind: 'settings_home', title: '⚙️ 设置家族 ①：设置一级总览导航主页', tokens: 'lg-page · Engine Status Hero Card · 4 Subpage Rows', specs: ['清爽的冰晶白磨砂一级设置主页：顶部展示「本地离线光学引擎运行正常 · 永久 $0 零上传 · 已存 12 个配方」状态卡，下方清晰列出四大二级设置入口与常用总开关。'] },
+      { code: 'H4', group: 'H', kind: 'settings_sub_quality_live', title: '⚙️ 设置家族 ②：画质、格式、实况照片与边框设置页', tokens: 'Segmented Controls · HEIF/JPEG · 12/24/48MP · Live Prefs', specs: ['二级子页 1：精细配置「高效 HEIF / 兼容 JPEG」、「12MP 极速 / 24MP 默认高清 / 48MP 满像素分段器」、「◎ 实况默认状态与环境音开关」、「±4° 自动水平扶正」、「前置自拍镜像」与「默认光学边框样式」。'] },
+      { code: 'H5', group: 'H', kind: 'settings_sub_ai_buttons', title: '⚙️ 设置家族 ③：离线 AI、自动变焦与实体音量键自定义页', tokens: 'Lossless Zoom Cap Slider · Volume Key Mapper · TTS Voice', specs: ['二级子页 2：配置「无损自动变焦上限滑尺 (1.5x ~ 2.5x / Pro 5.0x)」、「防眨眼/猫狗看镜头自动抓拍触发模式」、「离线语音播报语速与触发场景」，以及「实体音量 +/- 键功能映射（拍照快门 / 长按高速连拍 / 变焦推拉）」！'] },
+      { code: 'H6', group: 'H', kind: 'settings_sub_diag_backup', title: '⚙️ 设置家族 ④：监看外观、权限绿灯自检、备份与缓存页', tokens: 'Permission Health Matrix · JSON Backup/Restore · Cache Clean', specs: ['二级子页 3：配置「超取景框白磨砂浓度滑杆」、「峰值四色与灵敏度 / 斑马纹 IRE 阈值」；提供直观的「相机✓ / 相册✓ / 陀螺仪✓ / GPS可选」四项权限健康自检面板、个人配方 JSON 导出恢复、清理缩略图缓存与版本信息。'] }
+    ];
+
+    let uiState = { filterGroup: 'all', daylight: true, redlines: false, compactScale: true };
+
+    function renderFilterBar() {
+      document.getElementById('groupFilterBar').innerHTML = GROUPS.map(g => {
+        const active = uiState.filterGroup === g.id;
+        return `<button onclick="setGroup('${g.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition border ${
+          active ? 'bg-sky-600 text-white border-sky-600 shadow-sm' : 'bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)]'
+        }">${g.title}</button>`;
+      }).join('');
+    }
+    function setGroup(gid) { uiState.filterGroup = gid; renderFilterBar(); renderAtlas(); }
+    function toggleDaylight() {
+      uiState.daylight = !uiState.daylight;
+      document.getElementById('btnLight').textContent = uiState.daylight ? '☀️ 背景光线: 明快日光' : '🌙 背景光线: 城市暮色';
+      renderAtlas();
+    }
+    function toggleRedline() {
+      uiState.redlines = !uiState.redlines;
+      const btn = document.getElementById('btnRed');
+      btn.textContent = uiState.redlines ? '📐 5区尺寸红线: 开' : '📐 5区尺寸红线: 关';
+      btn.style.background = uiState.redlines ? '#F43F5E' : '';
+      btn.style.color = uiState.redlines ? '#FFF' : '';
+      renderAtlas();
+    }
+    function toggleZoomScale() {
+      uiState.compactScale = !uiState.compactScale;
+      document.getElementById('btnScale').textContent = uiState.compactScale ? '🔍 画板尺寸: 紧凑全景' : '🔍 画板尺寸: 1:1 大图';
+      renderAtlas();
+    }
+
+    function bgSvg(type) {
+      const day = uiState.daylight;
+      if (type === 'arch') {
+        return `<svg viewBox="0 0 320 690" class="w-full h-full" preserveAspectRatio="xMidYMid slice">
+          <defs><linearGradient id="gA" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${day?'#38bdf8':'#1e293b'}"/><stop offset="55%" stop-color="${day?'#bae6fd':'#334155'}"/><stop offset="100%" stop-color="${day?'#cbd5e1':'#0f172a'}"/></linearGradient></defs>
+          <rect width="320" height="690" fill="url(#gA)"/><ellipse cx="96" cy="170" rx="86" ry="26" fill="rgba(255,255,255,0.72)"/>
+          <polygon points="160,140 116,280 76,690 244,690 204,280" fill="${day?'#64748b':'#1e293b'}" stroke="rgba(255,255,255,0.5)" stroke-width="1.4"/>
+          <polygon points="160,140 160,690 244,690 204,280" fill="${day?'#475569':'#0f172a'}"/>
+        </svg>`;
+      }
+      if (type === 'food') {
+        return `<svg viewBox="0 0 320 690" class="w-full h-full" preserveAspectRatio="xMidYMid slice">
+          <rect width="320" height="690" fill="${day?'#c8ad92':'#3c2a1e'}"/>
+          <circle cx="144" cy="382" r="74" fill="#f8fafc"/><circle cx="144" cy="382" r="52" fill="#d97706"/>
+          <circle cx="232" cy="252" r="34" fill="#fff"/><circle cx="232" cy="252" r="25" fill="#78350f"/>
+          <circle cx="88" cy="244" r="26" fill="#f59e0b"/>
+        </svg>`;
+      }
+      if (type === 'pet_macro') {
+        return `<svg viewBox="0 0 320 690" class="w-full h-full" preserveAspectRatio="xMidYMid slice">
+          <rect width="320" height="690" fill="${day?'#4ade80':'#064e3b'}"/>
+          <circle cx="160" cy="340" r="64" fill="#fb7185"/><circle cx="160" cy="340" r="38" fill="#fda4af"/><circle cx="160" cy="340" r="15" fill="#fef08a"/>
+        </svg>`;
+      }
+      if (type === 'waterfall') {
+        return `<svg viewBox="0 0 320 690" class="w-full h-full" preserveAspectRatio="xMidYMid slice">
+          <rect width="320" height="690" fill="#1e3a5f"/>
+          <rect x="96" y="120" width="128" height="440" rx="22" fill="rgba(224,242,254,0.78)"/>
+          <line x1="126" y1="130" x2="126" y2="550" stroke="#FFF" stroke-width="6" opacity="0.65"/>
+          <line x1="162" y1="130" x2="162" y2="550" stroke="#FFF" stroke-width="10" opacity="0.75"/>
+          <line x1="196" y1="130" x2="196" y2="550" stroke="#FFF" stroke-width="5" opacity="0.6"/>
+        </svg>`;
+      }
+      if (type === 'aurora') {
+        return `<svg viewBox="0 0 320 690" class="w-full h-full" preserveAspectRatio="xMidYMid slice">
+          <defs><linearGradient id="gAu" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#93c5fd"/><stop offset="48%" stop-color="#e0e7ff"/><stop offset="100%" stop-color="#a7f3d0"/></linearGradient></defs>
+          <rect width="320" height="690" fill="url(#gAu)"/><circle cx="80" cy="180" r="110" fill="rgba(255,255,255,0.55)"/><circle cx="250" cy="510" r="130" fill="rgba(167,243,208,0.48)"/>
+        </svg>`;
+      }
+      return `<svg viewBox="0 0 320 690" class="w-full h-full" preserveAspectRatio="xMidYMid slice">
+        <defs><linearGradient id="gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${day?'#60a5fa':'#312e81'}"/><stop offset="46%" stop-color="${day?'#fed7aa':'#6d28d9'}"/><stop offset="75%" stop-color="${day?'#94a3b8':'#1e293b'}"/><stop offset="100%" stop-color="${day?'#64748b':'#0f172a'}"/></linearGradient></defs>
+        <rect width="320" height="690" fill="url(#gP)"/><circle cx="64" cy="112" r="42" fill="rgba(255,255,255,0.3)"/>
+        <circle cx="160" cy="242" r="23" fill="${day?'#fdba74':'#cbd5e1'}"/>
+        <path d="M124 292 C132 270,188 270,196 292 L188 378 L204 522 L182 522 L166 388 L154 388 L138 522 L116 522 L132 378 Z" fill="rgba(255,255,255,0.82)"/>
+      </svg>`;
+    }
+
+    function dynamicIsland(gaze = false) {
+      return `
+        <div class="pt-2 pb-0.5 flex flex-col items-center z-30 relative shrink-0">
+          <div class="flex items-center justify-between px-2.5" style="width:96px;height:23px;border-radius:999px;background:#07080a;border:1px solid rgba(255,255,255,0.18);">
+            <span class="w-2 h-2 rounded-full bg-sky-900"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+          </div>
+          ${gaze ? `<div class="flex flex-col items-center mt-0.5"><div class="w-3.5 h-3.5 rounded-full border-2 border-white flex items-center justify-center"><div class="w-1.5 h-1.5 rounded-full bg-white"></div></div><span class="lg-pill px-2 py-0.5 rounded-full font-bold gts mt-0.5" style="font-size:8.5px;">视线看这里 ✨</span></div>` : ''}
+        </div>`;
+    }
+
+    function renderTopBar(opts = {}) {
+      const rot = opts.rot90 ? 'transform:rotate(90deg);' : '';
+      const liveOn = opts.liveOff ? false : true;
+      return `
+        ${dynamicIsland(opts.gazeDot)}
+        ${opts.thermalBanner ? `<div class="mx-2.5 mb-0.5 lg-rose rounded-full px-2.5 py-0.5 flex justify-between z-30" style="font-size:8.5px;"><span class="font-bold gts">🌡️ 机身偏热 · 已降帧至纯工具省电态</span><span class="underline font-bold">好</span></div>` : ''}
+        ${opts.liveCapturing ? `<div class="mx-auto mb-0.5 lg-amber rounded-full px-3 py-0.5 font-extrabold gts z-30" style="font-size:9px;">● LIVE 实况采集中 · 请端稳 1.5s</div>` : ''}
+        <div class="px-2.5 flex items-center justify-between z-20 shrink-0" style="height:34px;">
+          <div class="flex items-center gap-1">
+            <span class="${opts.aiOff ? 'lg-pill gts' : 'lg-pearl'} px-2 py-0.5 rounded-full font-bold" style="font-size:9.5px;">
+              ${opts.aiOff ? '🛠️ 纯工具' : '✨ AI'}
+            </span>
+            <span class="${liveOn ? 'lg-pearl' : 'lg-pill gts'} px-2 py-0.5 rounded-full font-extrabold" style="font-size:9.5px;${rot}">
+              ${liveOn ? '◎ 实况' : '⊘ 实况'}
+            </span>
+          </div>
+          <div class="flex items-center gap-1">
+            <span class="lg-pill px-2 py-0.5 rounded-full font-bold tabular-nums gts" style="font-size:9px;${rot}">${opts.ratio || '4:3'}</span>
+            <span class="${opts.trayOpen ? 'lg-pearl' : 'lg-pill gts'} w-6 h-6 rounded-full flex items-center justify-center font-bold" style="font-size:11px;${rot}">⌄</span>
+            <span class="lg-pill w-6 h-6 rounded-full flex items-center justify-center gts" style="font-size:11px;${rot}">⚙️</span>
+          </div>
+        </div>`;
+    }
+
+    function renderDock(opts = {}) {
+      const mode = opts.mode || 'coach';
+      const aligned = opts.aligned || false;
+      const rot = opts.rot90 ? 'transform:rotate(90deg);' : '';
+      return `
+        <div class="px-2 pb-1.5 pt-0.5 z-20 shrink-0">
+          <div class="lg-dock rounded-[25px] px-2.5 pt-1.5 pb-2 flex flex-col gap-1.5">
+            ${opts.friendLock ? '' : `
+              <div class="flex items-center justify-center gap-2" style="font-size:9.5px;">
+                <span class="${mode==='coach'?'lg-pearl':'gts'} px-2.5 py-0.5 rounded-full font-bold">导拍</span>
+                <span class="${mode==='selfie'?'lg-pearl':'gts'} px-2.5 py-0.5 rounded-full font-bold">自拍</span>
+                <span class="${mode==='pro'?'lg-pearl':'gts'} px-2.5 py-0.5 rounded-full font-bold">专业</span>
+              </div>`}
+            <div class="flex items-center justify-between">
+              <div class="relative w-9 h-9 rounded-xl overflow-hidden lg-pill flex items-center justify-center">
+                <div class="w-full h-full" style="background:linear-gradient(135deg,#93c5fd,#e0f2fe);"></div>
+                <span class="absolute bottom-0 inset-x-0 text-center font-bold" style="background:rgba(255,255,255,0.88);color:#0F172A;font-size:7.5px;">相册</span>
+              </div>
+              <div class="lg-pill w-8 h-8 rounded-full flex flex-col items-center justify-center" style="${rot}">
+                <span class="gts" style="font-size:10px;">⧉</span><span class="gts font-bold" style="font-size:7px;">叠图</span>
+              </div>
+              <div class="w-13 h-13 rounded-full flex items-center justify-center" style="width:52px;height:52px;background:${aligned?'rgba(16,185,129,0.34)':'rgba(255,255,255,0.22)'};border:2.5px solid ${aligned?'#A7F3D0':'#FFFFFF'};">
+                <div class="rounded-full" style="width:38px;height:38px;background:${aligned?'#6EE7B7':'rgba(255,255,255,0.92)'};"></div>
+              </div>
+              <div class="lg-pill w-8 h-8 rounded-full flex flex-col items-center justify-center" style="${rot}">
+                <span class="gts" style="font-size:10px;">◐</span><span class="gts font-bold" style="font-size:7px;">${mode==='pro'?'参数':'胶片'}</span>
+              </div>
+              <div class="lg-pill w-9 h-9 rounded-full flex items-center justify-center gts" style="font-size:13px;${rot}">↻</div>
+            </div>
+          </div>
+          <div class="mx-auto mt-1 rounded-full" style="width:94px;height:3.5px;background:rgba(255,255,255,0.68);"></div>
+        </div>`;
+    }
+
+    function renderRedlines() {
+      if (!uiState.redlines) return '';
+      return `
+        <div class="absolute inset-0 z-40 pointer-events-none">
+          <div class="absolute inset-x-0 top-[30px] h-[34px]" style="border-top:1px dashed #F43F5E;border-bottom:1px dashed #F43F5E;background:rgba(244,63,94,0.12);"><span class="px-1 font-mono font-bold" style="background:#F43F5E;color:#FFF;font-size:8px;">Zone A 44pt</span></div>
+          <div class="absolute inset-x-0 top-[64px] h-[46px]" style="border-bottom:1px dashed #0EA5E9;background:rgba(14,165,233,0.12);"><span class="px-1 font-mono font-bold" style="background:#0EA5E9;color:#FFF;font-size:8px;">Zone B 54pt</span></div>
+          <div class="absolute inset-x-3 top-[140px] bottom-[176px] border border-dashed border-white flex items-center justify-center"><span class="px-1.5 py-0.5 rounded font-mono font-bold" style="background:rgba(15,23,42,0.75);color:#FFF;font-size:8px;">Zone C 纯净核心窗</span></div>
+          <div class="absolute inset-x-0 bottom-[100px] h-[52px]" style="border-top:1px dashed #10B981;background:rgba(16,185,129,0.12);"><span class="px-1 font-mono font-bold" style="background:#10B981;color:#FFF;font-size:8px;">Zone D 拇指弧</span></div>
+        </div>`;
+    }
+
+    /* Render each of the 42 distinct screens */
+    function renderInterior(scr) {
+      const k = scr.kind;
+
+      // ---- 1. ONBOARDING ----
+      if (k === 'splash') {
+        return `<div class="absolute inset-0">${bgSvg('aurora')}</div>
+          <div class="relative z-20 flex-1 flex flex-col items-center justify-center p-6 text-slate-900">
+            <div class="w-24 h-24 rounded-[30px] lg-sheet flex items-center justify-center shadow-xl">
+              <div class="w-14 h-14 rounded-full border-[3px] border-white flex items-center justify-center" style="background:rgba(255,255,255,0.45);"><div class="w-5 h-5 rounded-full bg-emerald-400"></div></div>
+            </div>
+            <div class="text-lg font-extrabold mt-4">FrameMate 拍搭</div>
+            <div class="text-xs font-semibold opacity-75 mt-1">全题材光学构图与实况导拍相机</div>
+            <div class="mt-14 lg-pearl px-3.5 py-1 rounded-full font-bold" style="font-size:9.5px;">100% 本地离线运算 · 永久 $0 零上传</div>
+          </div>`;
+      }
+      if (k === 'perm_ask') {
+        return `<div class="absolute inset-0">${bgSvg('aurora')}</div>${dynamicIsland()}
+          <div class="relative z-20 flex-1 flex items-center justify-center px-3.5">
+            <div class="lg-sheet rounded-[28px] p-4 w-full space-y-2.5 text-slate-900">
+              <div class="text-sm font-extrabold text-center">开启光学取景与实况相册</div>
+              <div class="lg-pearl rounded-2xl p-2.5" style="font-size:9.5px;"><div class="font-bold">📷 摄像头权限（必需）</div><div class="opacity-75">用于全题材实时构图导拍、◎实况采集与最高画质直出。</div></div>
+              <div class="lg-pearl rounded-2xl p-2.5" style="font-size:9.5px;"><div class="font-bold">🖼️ 系统相册读写权限（推荐）</div><div class="opacity-75">导入同款参考图、内置相册检视及成片防丢直存。</div></div>
+              <div class="text-center font-bold py-2.5 rounded-full shadow" style="background:#0F172A;color:#FFF;font-size:10.5px;">授权并进入取景器</div>
+            </div>
+          </div><div class="h-4"></div>`;
+      }
+      if (k === 'coach_marks') {
+        return `<div class="absolute inset-0">${bgSvg('portrait')}</div>${renderTopBar()}
+          <div class="absolute inset-0 z-30 flex flex-col justify-between p-3" style="background:rgba(15,23,42,0.56);backdrop-filter:blur(3px);">
+            <div class="mt-9 ml-1 lg-pearl rounded-2xl p-2.5 max-w-[230px]" style="font-size:9.5px;">
+              <div class="font-extrabold">① 顶部双核心开关 (1/3)</div>
+              <div class="opacity-80 mt-0.5">左侧一键切换「AI增强 / 零耗电纯工具」，旁侧常驻「◎ 实况照片」开关。</div>
+            </div>
+            <div class="mx-auto lg-sheet rounded-2xl p-2.5 max-w-[245px] text-white" style="font-size:9.5px;">
+              <div class="font-extrabold gts">② 导入网图防变形叠拍 (2/3)</div>
+              <div class="gts mt-0.5">点底部「叠图」导入小红书网图，自动匹配画幅遮幅并抠出透明轮廓线。</div>
+            </div>
+            <div class="mb-20 flex flex-col items-center gap-2">
+              <div class="lg-pearl rounded-2xl p-2.5 max-w-[240px]" style="font-size:9.5px;">
+                <div class="font-extrabold">③ 帮拍防误触锁定 (3/3)</div>
+                <div class="opacity-80 mt-0.5">递给朋友前点锁定，朋友只需把画面移到绿圈亮起按下快门即可！</div>
+              </div>
+              <span class="lg-jade px-5 py-1.5 rounded-full font-extrabold text-white gts" style="font-size:10.5px;">开始拍摄 →</span>
+            </div>
+          </div>
+          ${renderDock()}`;
+      }
+      if (k === 'perm_denied_thermal') {
+        return `<div class="absolute inset-0">${bgSvg('portrait')}</div>${renderTopBar({ aiOff: true, thermalBanner: true })}
+          <div class="relative z-20 flex-1 flex items-center justify-center px-3.5">
+            <div class="lg-sheet rounded-[26px] p-3.5 w-full space-y-2 text-center">
+              <div class="text-xs font-extrabold gts">相册访问权限受限</div>
+              <p class="gts leading-relaxed" style="font-size:9.5px;">开启「照片 → 完全访问」后即可使用内置相册浏览、◎实况选封面帧及成片防丢直存。</p>
+              <div class="flex gap-2 pt-1" style="font-size:9.5px;">
+                <span class="flex-1 lg-pill py-1.5 rounded-full font-bold gts">稍后</span>
+                <span class="flex-1 lg-pearl py-1.5 rounded-full font-extrabold">去系统设置开启 ↗</span>
+              </div>
+            </div>
+          </div>${renderDock()}`;
+      }
+
+      // ---- 7. BUILT-IN ALBUM & GALLERY SCREENS (G1 - G7) ----
+      if (k === 'album_grid_home' || k === 'album_batch_select') {
+        const batch = k === 'album_batch_select';
+        const cards = [
+          { bg: 'linear-gradient(135deg,#60a5fa,#fed7aa)', live: true, tag: '街拍2x', sel: true },
+          { bg: 'linear-gradient(135deg,#38bdf8,#475569)', live: false, tag: '建筑+16°', sel: true },
+          { bg: 'linear-gradient(135deg,#d97706,#78350f)', live: true, tag: '美食90°', sel: false },
+          { bg: 'linear-gradient(135deg,#4ade80,#fb7185)', live: true, tag: '微距峰值', sel: true },
+          { bg: 'linear-gradient(135deg,#818cf8,#c084fc)', live: false, tag: '连拍(18)', sel: false },
+          { bg: 'linear-gradient(135deg,#94a3b8,#1e293b)', live: true, tag: '★收藏', sel: false },
+          { bg: 'linear-gradient(135deg,#fda4af,#fecdd3)', live: true, tag: '柔光自拍', sel: false },
+          { bg: 'linear-gradient(135deg,#2dd4bf,#0f766e)', live: false, tag: '长曝光', sel: false },
+          { bg: 'linear-gradient(135deg,#fbbf24,#b45309)', live: true, tag: '45°咖啡', sel: false }
+        ];
+        return `
+          <div class="absolute inset-0 lg-page flex flex-col justify-between">
+            ${dynamicIsland()}
+            <div class="px-3 py-1.5 flex items-center justify-between border-b border-slate-300/60">
+              <span class="lg-card-light px-2.5 py-0.5 rounded-full font-bold" style="font-size:9.5px;">‹ 返回相机</span>
+              <span class="font-extrabold text-xs">内置光学相册 (128)</span>
+              <span class="lg-pearl px-2.5 py-0.5 rounded-full font-extrabold" style="font-size:9.5px;">${batch ? '取消 (已选3)' : '多选'}</span>
+            </div>
+            <div class="px-2.5 py-1.5 flex gap-1 overflow-x-auto no-scrollbar" style="font-size:9px;">
+              <span class="px-2.5 py-0.5 rounded-full font-bold bg-slate-900 text-white">全部 128</span>
+              <span class="lg-card-light px-2 py-0.5 rounded-full font-bold">◎ 实况 54</span>
+              <span class="lg-card-light px-2 py-0.5 rounded-full font-bold">同款打卡 31</span>
+              <span class="lg-card-light px-2 py-0.5 rounded-full font-bold">★ 收藏 16</span>
+            </div>
+            <div class="flex-1 px-2 grid grid-cols-3 gap-1.5 content-start overflow-hidden">
+              ${cards.map(c => `
+                <div class="relative rounded-xl overflow-hidden shadow-sm" style="height:122px;background:${c.bg};">
+                  ${c.live ? '<span class="absolute top-1 left-1 px-1.5 py-0.2 rounded-full font-extrabold" style="background:rgba(255,255,255,0.85);color:#0F172A;font-size:7.5px;">◎ LIVE</span>' : ''}
+                  ${batch ? `<span class="absolute top-1 right-1 w-4 h-4 rounded-full flex items-center justify-center font-bold" style="background:${c.sel?'#0EA5E9':'rgba(255,255,255,0.6)'};color:#FFF;font-size:9px;">${c.sel?'✓':''}</span>` : ''}
+                  <span class="absolute bottom-1 left-1 right-1 truncate px-1 rounded font-semibold text-white gts" style="background:rgba(0,0,0,0.32);font-size:7.5px;">${c.tag}</span>
+                </div>
+              `).join('')}
+            </div>
+            ${batch ? `
+              <div class="m-2.5 lg-card-light rounded-2xl p-2.5 flex items-center justify-between font-bold" style="font-size:9.5px;">
+                <span>📤 分享(3)</span><span>🖼️ 批量加边框</span><span>★ 收藏</span><span class="text-rose-600">🗑️ 删除</span>
+              </div>` : `
+              <div class="p-2 text-center font-semibold text-slate-500" style="font-size:9px;">所有照片与系统「照片」图库实时双向同步 · 零丢图风险</div>
+            `}
+          </div>`;
+      }
+
+      if (k === 'album_photo_viewer' || k === 'live_playback_preview') {
+        const playing = k === 'live_playback_preview';
+        return `
+          <div class="absolute inset-0">${bgSvg('portrait')}</div>
+          ${dynamicIsland()}
+          <div class="relative z-20 px-3 py-1 flex items-center justify-between">
+            <span class="lg-pill px-2.5 py-0.5 rounded-full font-bold gts" style="font-size:9.5px;">‹ 相册墙</span>
+            <div class="flex gap-1">
+              <span class="${playing ? 'lg-amber' : 'lg-pearl'} px-2.5 py-0.5 rounded-full font-extrabold" style="font-size:9px;">
+                ${playing ? '◎ LIVE 动态回放中 🔊' : '◎ 实况 · 48MP HEIF'}
+              </span>
+            </div>
+            <span class="lg-pill px-2 py-0.5 rounded-full font-bold gts" style="font-size:10px;">★</span>
+          </div>
+          <div class="relative z-20 flex-1 flex items-center justify-center">
+            ${playing ? '<div class="lg-jade px-3.5 py-1 rounded-full font-bold gts" style="font-size:10px;">长按回放前后 3.0s 实况动态音画</div>' : ''}
+          </div>
+          <div class="relative z-20 m-2.5 lg-dock rounded-[24px] p-2.5 flex items-center justify-between text-center font-bold gts" style="font-size:8.5px;">
+            <div><div>⇄</div><div>同款对比</div></div>
+            <div><div>◎</div><div>实况选帧</div></div>
+            <div><div>🖼️</div><div>光学边框</div></div>
+            <div><div>ⓘ</div><div>光学档案↑</div></div>
+            <div><div>📤</div><div>系统分享</div></div>
+          </div>`;
+      }
+
+      if (k === 'live_keyframe_picker') {
+        return `
+          <div class="absolute inset-0">${bgSvg('portrait')}</div>
+          ${dynamicIsland()}
+          <div class="relative z-20 px-3 py-1 flex items-center justify-between">
+            <span class="lg-pill px-2.5 py-0.5 rounded-full font-bold gts" style="font-size:9.5px;">取消</span>
+            <span class="lg-pearl px-3 py-0.5 rounded-full font-extrabold" style="font-size:9.5px;">设为主要封面照片</span>
+          </div>
+          <div class="relative z-20 flex-1 flex flex-col items-center justify-end pb-2">
+            <span class="lg-jade px-3 py-0.5 rounded-full font-bold gts mb-2" style="font-size:9px;">✨ AI 已定位第 9 帧：全员睁眼 · 表情最佳</span>
+          </div>
+          <div class="relative z-20 m-2 lg-sheet rounded-[26px] p-3 space-y-2">
+            <div class="flex justify-between items-center font-bold gts" style="font-size:9.5px;">
+              <span>🔊 保留实况原声: 开</span><span class="tabular-nums">+0.4s / 3.0s</span>
+            </div>
+            <!-- 15-Frame Scrubber Filmstrip -->
+            <div class="relative flex items-center gap-0.5 h-12 rounded-xl overflow-hidden p-1" style="background:rgba(15,23,42,0.35);">
+              ${[1,2,3,4,5,6,7,8,9,10,11,12].map(i => `
+                <div class="flex-1 h-full rounded relative ${i===7?'border-2 border-white scale-105 z-10':''}" style="background:${i%2===0?'#93c5fd':'#fed7aa'};">
+                  ${i===7?'<span class="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-emerald-400 border border-white"></span>':''}
+                </div>
+              `).join('')}
+            </div>
+            <div class="text-center gts" style="font-size:8.5px;">左右拖动白色选框，从实况前后 3 秒挑出最完美一帧替换封面</div>
+          </div>`;
+      }
+
+      if (k === 'live_effects_longexp') {
+        return `
+          <div class="absolute inset-0">${bgSvg('waterfall')}</div>
+          ${dynamicIsland()}
+          <div class="relative z-20 px-3 py-1 flex justify-between">
+            <span class="lg-pill px-2.5 py-0.5 rounded-full font-bold gts" style="font-size:9.5px;">‹ 返回大图</span>
+            <span class="lg-jade px-2.5 py-0.5 rounded-full font-bold gts" style="font-size:9.5px;">〰️ 丝绸长曝光已合成</span>
+          </div>
+          <div class="relative z-20 flex-1"></div>
+          <div class="relative z-20 m-2 lg-sheet rounded-[26px] p-3 space-y-2">
+            <div class="font-extrabold gts text-xs">◎ 实况动态特效切换（免三脚架手持慢门）</div>
+            <div class="grid grid-cols-4 gap-1.5 text-center font-bold" style="font-size:9px;">
+              <div class="lg-pill py-2 rounded-xl gts"><div>◎</div><div>实况</div></div>
+              <div class="lg-pill py-2 rounded-xl gts"><div>↻</div><div>循环</div></div>
+              <div class="lg-pill py-2 rounded-xl gts"><div>⇄</div><div>来回</div></div>
+              <div class="lg-pearl py-2 rounded-xl"><div>〰️</div><div>长曝光</div></div>
+            </div>
+          </div>`;
+      }
+
+      if (k === 'album_exif_recreate') {
+        return `
+          <div class="absolute inset-0 lg-page flex flex-col justify-between p-3">
+            ${dynamicIsland()}
+            <div class="flex items-center justify-between">
+              <span class="font-extrabold text-xs">光学档案与机位配方详情</span>
+              <span class="lg-card-light px-2.5 py-0.5 rounded-full font-bold" style="font-size:9.5px;">收起 ⌄</span>
+            </div>
+            <div class="lg-card-light rounded-2xl p-2.5 flex gap-2.5 items-center">
+              <div class="w-14 h-16 rounded-xl shrink-0" style="background:linear-gradient(135deg,#60a5fa,#fed7aa);"></div>
+              <div style="font-size:9.5px;">
+                <div class="font-extrabold">IMG_4829.HEIC (◎ 实况)</div>
+                <div class="text-slate-500 tabular-nums">2026-12-08 16:42 · 4032 × 3024 (12.2 MP)</div>
+                <div class="text-emerald-600 font-bold mt-0.5">✓ 已应用 ±4° 自动水平扶正 (-1.2°)</div>
+              </div>
+            </div>
+            <div class="lg-card-light rounded-2xl p-2.5 space-y-1.5" style="font-size:9.5px;">
+              <div class="font-extrabold">Apple iPhone 主摄光学参数</div>
+              <div class="grid grid-cols-4 gap-1 text-center tabular-nums font-bold">
+                <div class="bg-slate-100 py-1 rounded-lg">48mm (2x)</div>
+                <div class="bg-slate-100 py-1 rounded-lg">f/1.78</div>
+                <div class="bg-slate-100 py-1 rounded-lg">1/1200s</div>
+                <div class="bg-slate-100 py-1 rounded-lg">ISO 64</div>
+              </div>
+              <div class="text-slate-600">拍摄时俯仰角：<b>+5.0° (微仰显腿长)</b> · 滤镜：<b>清透人像 75%</b></div>
+            </div>
+            <div class="lg-card-light rounded-2xl p-2.5 flex justify-between items-center" style="font-size:9.5px;">
+              <div><div class="font-extrabold">📍 拍摄打卡足迹</div><div class="text-slate-500">上海 · 武康路街区 (GPS EXIF 已保留)</div></div>
+              <span class="px-2 py-1 rounded-lg bg-sky-100 text-sky-700 font-bold">地图 ↗</span>
+            </div>
+            <div class="py-2.5 rounded-full text-center font-extrabold text-white shadow" style="background:#0F172A;font-size:10.5px;">
+              ✨ 套用此照片焦段(2x)与倾角(+5°)再拍一张
+            </div>
+          </div>`;
+      }
+
+      if (k === 'album_burst_picker') {
+        return `
+          <div class="absolute inset-0">${bgSvg('portrait')}</div>
+          ${dynamicIsland()}
+          <div class="relative z-20 px-3 py-1 flex justify-between items-center">
+            <span class="lg-pill px-2.5 py-0.5 rounded-full font-bold gts" style="font-size:9.5px;">‹ 连拍簇 (18张)</span>
+            <span class="lg-jade px-2.5 py-0.5 rounded-full font-bold gts" style="font-size:9px;">✨ AI 识别出 2 张最佳睁眼帧</span>
+          </div>
+          <div class="relative z-20 flex-1"></div>
+          <div class="relative z-20 m-2 lg-sheet rounded-[26px] p-3 space-y-2">
+            <div class="flex gap-1.5 overflow-hidden">
+              ${[1,2,3,4,5].map(i => `
+                <div class="flex-1 h-16 rounded-xl relative ${i===2||i===4?'border-2 border-emerald-300':'opacity-65'}" style="background:linear-gradient(180deg,#60a5fa,#fed7aa);">
+                  ${(i===2||i===4)?'<span class="absolute top-1 right-1 w-3.5 h-3.5 rounded-full bg-emerald-400 text-slate-950 flex items-center justify-center font-black" style="font-size:8px;">✓</span>':''}
+                </div>
+              `).join('')}
+            </div>
+            <div class="py-2 rounded-full lg-pearl text-center font-extrabold" style="font-size:10px;">
+              仅保留勾选的 2 张最佳照片（清理其余 16 张废片）
+            </div>
+          </div>`;
+      }
+
+      if (k === 'post_compare_dual') {
+        return `
+          <div class="absolute inset-0">${bgSvg('portrait')}</div>
+          <div class="relative z-30 m-2 flex-1 rounded-[32px] lg-sheet p-3 flex flex-col justify-between text-white">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold gts">同款对齐检视</span>
+              <div class="flex gap-1" style="font-size:8.5px;">
+                <span class="lg-pearl px-2 py-0.5 rounded-full font-bold">左右并排</span>
+                <span class="lg-pill px-2 py-0.5 rounded-full font-bold gts">滑杆叠影</span>
+              </div>
+            </div>
+            <div class="flex-1 my-2 grid grid-cols-2 gap-1.5">
+              <div class="rounded-2xl relative border border-white/50" style="background:linear-gradient(180deg,#a5b4fc,#cbd5e1);">
+                <span class="absolute top-1.5 left-1.5 lg-pill px-1.5 py-0.5 rounded font-bold gts" style="font-size:8px;">参考网图</span>
+              </div>
+              <div class="rounded-2xl relative border border-emerald-300" style="background:linear-gradient(180deg,#7dd3fc,#94a3b8);">
+                <span class="absolute top-1.5 left-1.5 lg-pearl px-1.5 py-0.5 rounded font-bold" style="font-size:8px;">实拍成片</span>
+              </div>
+            </div>
+            <div class="lg-pill rounded-xl p-2 font-bold tabular-nums gts" style="font-size:9px;">
+              ✓ 已直存相册 · 2x (48mm) · 自动水平扶正 -1.3°
+            </div>
+          </div>`;
+      }
+
+      if (k === 'album_watermark_frame') {
+        return `
+          <div class="absolute inset-0 lg-page flex flex-col justify-between p-3">
+            ${dynamicIsland()}
+            <div class="flex justify-between items-center">
+              <span class="lg-card-light px-2.5 py-0.5 rounded-full font-bold" style="font-size:9.5px;">取消</span>
+              <span class="font-extrabold text-xs">极简光学参数打卡边框</span>
+              <span class="px-2.5 py-0.5 rounded-full font-bold bg-slate-900 text-white" style="font-size:9.5px;">另存新图</span>
+            </div>
+            <!-- White Gallery Matte Polaroid Optical Frame Preview -->
+            <div class="mx-3 my-2 bg-white rounded-xl p-3 shadow-lg space-y-2.5">
+              <div class="h-64 rounded-lg" style="background:linear-gradient(180deg,#38bdf8,#bae6fd 55%,#475569);"></div>
+              <div class="flex items-center justify-between px-1 pt-0.5 text-slate-900">
+                <div>
+                  <div class="font-extrabold" style="font-size:10px;">Shot on iPhone · FrameMate</div>
+                  <div class="text-slate-400 tabular-nums" style="font-size:8px;">2026.12.08  31°14'N 121°29'E</div>
+                </div>
+                <div class="text-right font-mono font-bold tabular-nums" style="font-size:8.5px;">
+                  <div>48mm  f/1.78</div>
+                  <div class="text-slate-400">1/1200s  ISO64</div>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-3 gap-1.5 text-center font-bold" style="font-size:9px;">
+              <span class="bg-slate-900 text-white py-1.5 rounded-xl">经典光学白边</span>
+              <span class="lg-card-light py-1.5 rounded-xl">冰晶磨砂透明栏</span>
+              <span class="lg-card-light py-1.5 rounded-xl">暗房胶片黑边</span>
+            </div>
+          </div>`;
+      }
+
+      // ---- 8. FULL 4-SCREEN SETTINGS FAMILY (H3 - H6) ----
+      if (k === 'settings_home') {
+        return `
+          <div class="absolute inset-0 lg-page flex flex-col justify-between p-3">
+            ${dynamicIsland()}
+            <div class="flex items-center justify-between pb-1">
+              <span class="font-extrabold text-sm">⚙️ 相机设置</span>
+              <span class="px-3 py-0.5 rounded-full bg-slate-900 text-white font-bold" style="font-size:9.5px;">完成</span>
+            </div>
+            <div class="lg-card-light rounded-2xl p-2.5 flex items-center justify-between">
+              <div style="font-size:9.5px;">
+                <div class="font-extrabold text-emerald-700">● 本地离线光学引擎已就绪</div>
+                <div class="text-slate-500 mt-0.5">永久 $0 零云端账单 · 已收藏 12 套机位配方</div>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-bold" style="font-size:8.5px;">V1.0</span>
+            </div>
+            <div class="space-y-1.5 my-auto" style="font-size:10px;">
+              <div class="lg-card-light rounded-2xl p-2.5 flex justify-between items-center">
+                <div><div class="font-bold">🖼️ 画质、格式、实况照片与水印</div><div class="text-slate-500" style="font-size:8.5px;">HEIF · 48MP · ◎实况开启 · ±4°自动扶正</div></div>
+                <span class="font-bold text-slate-400">›</span>
+              </div>
+              <div class="lg-card-light rounded-2xl p-2.5 flex justify-between items-center">
+                <div><div class="font-bold">✨ 离线 AI、自动变焦与实体按键</div><div class="text-slate-500" style="font-size:8.5px;">无损上限 2.5x · 防眨眼抓拍 · 音量键快门</div></div>
+                <span class="font-bold text-slate-400">›</span>
+              </div>
+              <div class="lg-card-light rounded-2xl p-2.5 flex justify-between items-center">
+                <div><div class="font-bold">📐 取景窗磨砂与专业监看偏好</div><div class="text-slate-500" style="font-size:8.5px;">冰晶超取景框 · 翠绿峰值 · 95% 斑马纹</div></div>
+                <span class="font-bold text-slate-400">›</span>
+              </div>
+              <div class="lg-card-light rounded-2xl p-2.5 flex justify-between items-center">
+                <div><div class="font-bold">🛡️ 权限诊断、配方 JSON 备份与缓存</div><div class="text-slate-500" style="font-size:8.5px;">四项权限绿灯 · 防7天自签重装一键备份</div></div>
+                <span class="font-bold text-slate-400">›</span>
+              </div>
+            </div>
+            <div class="lg-card-light rounded-2xl p-2.5 flex justify-between items-center" style="font-size:9.5px;">
+              <span class="font-bold">记住上次退出时的模式与胶片色</span>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-500 text-white font-bold" style="font-size:8.5px;">已开启</span>
+            </div>
+          </div>`;
+      }
+
+      if (k === 'settings_sub_quality_live') {
+        return `
+          <div class="absolute inset-0 lg-page flex flex-col justify-between p-3">
+            ${dynamicIsland()}
+            <div class="flex items-center gap-2 pb-1 border-b border-slate-300/60">
+              <span class="lg-card-light px-2 py-0.5 rounded-full font-bold" style="font-size:9.5px;">‹ 设置</span>
+              <span class="font-extrabold text-xs">画质、格式、实况与边框</span>
+            </div>
+            <div class="space-y-2 my-auto" style="font-size:9.5px;">
+              <div class="lg-card-light rounded-2xl p-2.5 space-y-1.5">
+                <div class="font-extrabold">图像编码与主摄分辨率策略</div>
+                <div class="grid grid-cols-2 gap-1 text-center font-bold"><span class="bg-slate-900 text-white py-1 rounded-lg">高效 HEIF (推荐)</span><span class="bg-slate-200/70 py-1 rounded-lg">最兼容 JPEG</span></div>
+                <div class="grid grid-cols-3 gap-1 text-center font-bold tabular-nums"><span class="bg-slate-200/70 py-1 rounded-lg">12MP 极速</span><span class="bg-slate-200/70 py-1 rounded-lg">24MP 高清</span><span class="bg-slate-900 text-white py-1 rounded-lg">48MP 满像素</span></div>
+              </div>
+              <div class="lg-card-light rounded-2xl p-2.5 space-y-1.5">
+                <div class="font-extrabold">◎ 实况照片 (Live Photo) 设置</div>
+                <div class="flex justify-between"><span>默认启动状态</span><span class="font-bold text-sky-600">自动 (按光线与动态)</span></div>
+                <div class="flex justify-between"><span>录制实况现场环境音</span><span class="px-2 rounded-full bg-emerald-500 text-white font-bold">开启</span></div>
+                <div class="flex justify-between"><span>采集期间顶部端稳防糊提示</span><span class="px-2 rounded-full bg-emerald-500 text-white font-bold">开启</span></div>
+              </div>
+              <div class="lg-card-light rounded-2xl p-2.5 space-y-1.5">
+                <div class="font-extrabold">成片几何校正与元数据</div>
+                <div class="flex justify-between"><span>成片 ±4° 自动地平线微旋扶正</span><span class="px-2 rounded-full bg-emerald-500 text-white font-bold">开启</span></div>
+                <div class="flex justify-between"><span>前置自拍镜像翻转保存</span><span class="px-2 rounded-full bg-emerald-500 text-white font-bold">开启</span></div>
+                <div class="flex justify-between"><span>写入完整镜头 EXIF 与可选 GPS</span><span class="px-2 rounded-full bg-emerald-500 text-white font-bold">开启</span></div>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      if (k === 'settings_sub_ai_buttons') {
+        return `
+          <div class="absolute inset-0 lg-page flex flex-col justify-between p-3">
+            ${dynamicIsland()}
+            <div class="flex items-center gap-2 pb-1 border-b border-slate-300/60">
+              <span class="lg-card-light px-2 py-0.5 rounded-full font-bold" style="font-size:9.5px;">‹ 设置</span>
+              <span class="font-extrabold text-xs">离线 AI、变焦与实体按键</span>
+            </div>
+            <div class="space-y-2 my-auto" style="font-size:9.5px;">
+              <div class="lg-card-light rounded-2xl p-2.5 space-y-1.5">
+                <div class="font-extrabold">AUTO 无损平滑变焦与救场</div>
+                <div class="flex justify-between tabular-nums"><span>无损自动变焦画质上限</span><span class="font-bold text-emerald-700">2.5x (严禁数码糊片)</span></div>
+                <div class="font-mono text-slate-400">1.5x ──────●──── 5.0x(Pro)</div>
+                <div class="flex justify-between"><span>逆光自动提亮人脸 / 天空压高光</span><span class="px-2 rounded-full bg-emerald-500 text-white font-bold">开启</span></div>
+              </div>
+              <div class="lg-card-light rounded-2xl p-2.5 space-y-1.5">
+                <div class="font-extrabold">防废片自动抓拍与离线语音</div>
+                <div class="flex justify-between"><span>人像防眨眼微笑自动快门</span><span class="font-bold text-sky-600">1.5s提示音抓拍</span></div>
+                <div class="flex justify-between"><span>猫狗正脸看镜头高速抓拍</span><span class="px-2 rounded-full bg-emerald-500 text-white font-bold">开启</span></div>
+                <div class="flex justify-between"><span>离线语音播报触发场景</span><span class="font-bold">仅后置盲拍自拍</span></div>
+              </div>
+              <div class="lg-card-light rounded-2xl p-2.5 space-y-1.5">
+                <div class="font-extrabold">实体音量 + / - 键与触感自定义</div>
+                <div class="grid grid-cols-3 gap-1 text-center font-bold"><span class="bg-slate-900 text-white py-1 rounded-lg">短按拍/长按连拍</span><span class="bg-slate-200/70 py-1 rounded-lg">推拉变焦</span><span class="bg-slate-200/70 py-1 rounded-lg">系统音量</span></div>
+                <div class="flex justify-between"><span>Taptic 水平归零与机械快门震动</span><span class="px-2 rounded-full bg-emerald-500 text-white font-bold">开启</span></div>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      if (k === 'settings_sub_diag_backup') {
+        return `
+          <div class="absolute inset-0 lg-page flex flex-col justify-between p-3">
+            ${dynamicIsland()}
+            <div class="flex items-center gap-2 pb-1 border-b border-slate-300/60">
+              <span class="lg-card-light px-2 py-0.5 rounded-full font-bold" style="font-size:9.5px;">‹ 设置</span>
+              <span class="font-extrabold text-xs">监看外观、权限诊断与备份</span>
+            </div>
+            <div class="space-y-2 my-auto" style="font-size:9.5px;">
+              <div class="lg-card-light rounded-2xl p-2.5 space-y-1">
+                <div class="font-extrabold">系统权限健康自检面板</div>
+                <div class="grid grid-cols-2 gap-1 font-bold" style="font-size:8.5px;">
+                  <span class="bg-emerald-50 text-emerald-700 p-1.5 rounded-lg">● 相机硬件: 正常</span>
+                  <span class="bg-emerald-50 text-emerald-700 p-1.5 rounded-lg">● 相册直存: 完全访问</span>
+                  <span class="bg-emerald-50 text-emerald-700 p-1.5 rounded-lg">● 6轴陀螺仪: 60Hz</span>
+                  <span class="bg-slate-100 text-slate-600 p-1.5 rounded-lg">○ GPS足迹: 按需可选</span>
+                </div>
+              </div>
+              <div class="lg-card-light rounded-2xl p-2.5 space-y-1.5">
+                <div class="font-extrabold">取景玻璃外观与专业监看</div>
+                <div class="flex justify-between"><span>超取景框白磨砂遮幅浓度</span><span class="font-bold tabular-nums">标准 15%</span></div>
+                <div class="flex justify-between"><span>峰值对焦颜色 / 斑马纹警报线</span><span class="font-bold tabular-nums text-emerald-700">翠绿 · 95% IRE</span></div>
+              </div>
+              <div class="lg-card-light rounded-2xl p-2.5 space-y-1.5">
+                <div class="font-extrabold">自签数据防丢备份与存储管理</div>
+                <div class="grid grid-cols-2 gap-1.5 text-center font-bold">
+                  <span class="bg-slate-900 text-white py-1.5 rounded-xl">📤 导出配方 .json</span>
+                  <span class="bg-slate-200 py-1.5 rounded-xl">📥 导入恢复备份</span>
+                </div>
+                <div class="flex justify-between text-slate-500"><span>临时缩略图缓存 (14.2 MB)</span><span class="text-rose-600 font-bold">一键清理</span></div>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      // ---- CAMERA VIEWFINDER BASED SCREENS ----
+      let sceneType = 'portrait';
+      if (k === 'coach_arch') sceneType = 'arch';
+      if (k === 'coach_food_90' || k === 'coach_food_45') sceneType = 'food';
+      if (k === 'coach_pet_macro' || k.startsWith('pro_')) sceneType = 'pet_macro';
+
+      const isAligned = k === 'coach_portrait_aligned';
+      const isFriendLock = k === 'friend_lock';
+      const isSelfie = k.startsWith('selfie_');
+      const isPro = k.startsWith('pro_');
+      const isRot90 = k === 'landscape_90_rotated';
+      const ratio = k === 'ref_tuner_workbench' ? '1:1' : isRot90 ? '16:9' : '4:3';
+      const topMatteH = ratio === '1:1' ? 164 : ratio === '16:9' ? 72 : 112;
+      const botMatteH = ratio === '1:1' ? 190 : ratio === '16:9' ? 102 : 146;
+
+      let hint = '↓ 蹲低并微仰 +5° 拍出大长腿';
+      if (isAligned) hint = '✨ 姿态与水平已对齐 · 微笑自动抓拍';
+      if (k === 'coach_arch') hint = '🏛️ 双点透视线已激活 · 保护云层高光';
+      if (k === 'coach_food_90') hint = '☕ 90° 俯拍双十字已重合 · 微距已锁';
+      if (k === 'coach_food_45') hint = '🥐 已吸附 -45° 黄金立体食欲角';
+      if (k === 'coach_pet_macro') hint = '🐾 低机位平视追踪 · 花蕊峰值已唤醒';
+      if (k === 'gesture_af_ae_split') hint = '□ 对焦与 ☀️ 测光已分离独立锁定';
+      if (k === 'gesture_zoom_burst_night') hint = '🌙 暗光手持防抖 1.5s · 连拍就绪';
+      if (k === 'live_toggle_menu') hint = '◎ 实况照片动态记录前后各 1.5s';
+      if (k === 'live_capturing') hint = '✨ 请保持稳定至 LIVE 指示灯完成';
+      if (isPro) hint = 'PRO 监看 · 原始感光线性直方图';
+      if (isRot90) hint = '🌄 横握风光 · 图标已原地 90° 弹簧旋转';
+
+      let centerHud = '';
+      const stroke = (isAligned || k === 'coach_food_90' || k === 'coach_food_45') ? '#6EE7B7' : '#FFFFFF';
+
+      if (k === 'coach_portrait_idle' || k === 'coach_portrait_aligned' || isFriendLock || k === 'live_capturing') {
+        centerHud += `<svg viewBox="0 0 320 420" class="absolute inset-0 w-full h-full">
+          <line x1="106" y1="0" x2="106" y2="420" stroke="rgba(255,255,255,0.3)" stroke-width="1"/><line x1="213" y1="0" x2="213" y2="420" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+          <circle cx="160" cy="124" r="24" fill="none" stroke="${stroke}" stroke-width="2.4"/>
+          <path d="M124 174 C132 152,188 152,196 174 L188 258 L204 398 M132 258 L116 398" fill="none" stroke="${stroke}" stroke-width="2.4"/>
+        </svg>`;
+      }
+      if (k === 'live_toggle_menu') {
+        centerHud += `
+          <div class="absolute top-1 left-12 lg-sheet rounded-2xl p-2 space-y-1 shadow-xl" style="font-size:9.5px;width:158px;">
+            <div class="lg-pearl px-2.5 py-1 rounded-xl font-extrabold">◎ 实况开启 (3.0s音画)</div>
+            <div class="lg-pill px-2.5 py-1 rounded-xl font-bold gts">◎A 实况自动</div>
+            <div class="lg-pill px-2.5 py-1 rounded-xl font-bold gts">⊘ 实况关闭</div>
+          </div>`;
+      }
+      if (k === 'gesture_af_ae_split') {
+        centerHud += `
+          <!-- Separated AF Green Box on Eyes + White AE Sun Circle on Backlit Cheek -->
+          <div class="absolute top-20 left-24 w-14 h-14 rounded-xl border-2 border-emerald-300 flex items-start justify-center pt-0.5" style="background:rgba(52,211,153,0.12);">
+            <span class="lg-jade px-1 rounded font-bold gts" style="font-size:7.5px;">AF 对焦</span>
+          </div>
+          <div class="absolute top-36 right-16 flex items-center gap-1.5">
+            <div class="w-12 h-12 rounded-full border-2 border-white flex flex-col items-center justify-center" style="background:rgba(255,255,255,0.18);">
+              <span style="font-size:11px;">☀️</span><span class="font-mono font-bold gts" style="font-size:7.5px;">+0.7EV</span>
+            </div>
+            <div class="h-20 w-3.5 rounded-full lg-pill flex flex-col items-center justify-center"><div class="w-1 h-9 bg-white rounded-full"></div></div>
+          </div>`;
+      }
+      if (k === 'gesture_zoom_burst_night') {
+        centerHud += `
+          <div class="absolute top-3 left-1/2 -translate-x-1/2 flex gap-1.5">
+            <span class="lg-pearl px-2.5 py-0.5 rounded-full font-extrabold tabular-nums" style="font-size:9.5px;">⚡ 连拍 [ 18 张 ]</span>
+            <span class="lg-amber px-2.5 py-0.5 rounded-full font-extrabold tabular-nums gts" style="font-size:9.5px;">🌙 夜景 1.5s</span>
+          </div>
+          <div class="absolute top-24 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full border border-white/70 flex items-center justify-center">
+            <div class="w-3 h-3 rounded-full bg-amber-300"></div>
+          </div>
+          <div class="absolute bottom-2 inset-x-3 lg-sheet rounded-2xl p-2 text-center">
+            <div class="font-extrabold tabular-nums gts text-xs">1.8x <span style="font-size:8.5px;">(2.5x 无损画质上限内)</span></div>
+            <div class="flex justify-between px-2 mt-1 font-mono tabular-nums gts" style="font-size:8.5px;"><span>0.5x</span><span>1x</span><span class="lg-pearl px-1.5 rounded">1.8x</span><span class="text-emerald-200">2.5x|</span><span>3x</span></div>
+          </div>`;
+      }
+      if (k === 'coach_arch') {
+        centerHud += `<svg viewBox="0 0 320 420" class="absolute inset-0 w-full h-full">
+          <line x1="160" y1="12" x2="160" y2="408" stroke="#FFF" stroke-dasharray="7,5" stroke-width="1.5"/>
+          <line x1="118" y1="0" x2="72" y2="420" stroke="#6EE7B7" stroke-width="2.2"/><line x1="202" y1="0" x2="248" y2="420" stroke="#6EE7B7" stroke-width="2.2"/>
+        </svg>`;
+      }
+      if (k === 'coach_food_90') {
+        centerHud += `<svg viewBox="0 0 320 420" class="absolute inset-0 w-full h-full">
+          <circle cx="144" cy="262" r="74" fill="none" stroke="#6EE7B7" stroke-dasharray="6,4" stroke-width="2.2"/>
+          <circle cx="160" cy="210" r="20" fill="rgba(52,211,153,0.22)" stroke="#6EE7B7" stroke-width="2"/>
+          <line x1="146" y1="210" x2="174" y2="210" stroke="#6EE7B7" stroke-width="2.4"/><line x1="160" y1="196" x2="160" y2="224" stroke="#6EE7B7" stroke-width="2.4"/>
+        </svg>`;
+      }
+      if (k === 'coach_food_45') {
+        centerHud += `<svg viewBox="0 0 320 420" class="absolute inset-0 w-full h-full">
+          <ellipse cx="160" cy="248" rx="90" ry="50" fill="none" stroke="#6EE7B7" stroke-width="2.5"/>
+          <rect x="272" y="148" width="38" height="114" rx="12" fill="rgba(255,255,255,0.24)" stroke="#FFF"/><text x="291" y="210" fill="#6EE7B7" font-size="10" font-weight="bold" text-anchor="middle">-45°✓</text>
+        </svg>`;
+      }
+      if (k === 'coach_pet_macro') {
+        centerHud += `<svg viewBox="0 0 320 420" class="absolute inset-0 w-full h-full"><circle cx="160" cy="218" r="60" fill="none" stroke="#6EE7B7" stroke-dasharray="4,2" stroke-width="2.6"/></svg>
+          <div class="absolute bottom-2.5 left-1/2 -translate-x-1/2 lg-jade px-3 py-0.5 rounded-full font-bold gts" style="font-size:9px;">● 微距局部峰值对焦已唤醒</div>`;
+      }
+      if (k === 'recipe_save_modal') {
+        centerHud += `<div class="absolute inset-x-4 top-14 lg-sheet rounded-3xl p-3.5 space-y-2 shadow-2xl">
+          <div class="font-extrabold gts text-xs text-center">★ 存为我的机位配方</div>
+          <div class="lg-pearl rounded-xl px-2.5 py-1.5 font-semibold" style="font-size:9.5px;">武康路街拍全身 2x 显腿长</div>
+          <div class="flex flex-wrap gap-1" style="font-size:8px;"><span class="lg-pill px-2 py-0.5 rounded-full font-bold gts">2x</span><span class="lg-pill px-2 py-0.5 rounded-full font-bold gts">+5°</span><span class="lg-pill px-2 py-0.5 rounded-full font-bold gts">◎实况</span><span class="lg-pill px-2 py-0.5 rounded-full font-bold gts">清透人像</span></div>
+          <div class="flex gap-2 pt-1" style="font-size:9.5px;"><span class="flex-1 lg-pill py-1 rounded-full text-center font-bold gts">取消</span><span class="flex-1 lg-pearl py-1 rounded-full text-center font-extrabold">保存</span></div>
+        </div>`;
+      }
+      if (isFriendLock) {
+        centerHud += `<div class="absolute inset-0 flex flex-col items-center justify-center">
+          <div class="w-24 h-24 rounded-full lg-jade flex items-center justify-center"><div class="w-16 h-16 rounded-full border-2 border-dashed border-white"></div></div>
+          <div class="absolute bottom-2.5 lg-jade px-3.5 py-1 rounded-full font-bold gts" style="font-size:9.5px;">✓ 已对准变绿 · 请按快门！</div>
+        </div>`;
+      }
+      if (k === 'recipe_backup_manage') {
+        centerHud += `<div class="absolute inset-x-3 bottom-1 top-6 lg-sheet rounded-3xl p-3 flex flex-col justify-between">
+          <div class="flex justify-between items-center border-b border-white/30 pb-1"><span class="font-extrabold gts text-xs">我的机位收藏夹 (3)</span><span class="lg-pearl px-2 py-0.5 rounded-full font-bold" style="font-size:8.5px;">📤 导出 JSON</span></div>
+          <div class="space-y-1.5 my-auto" style="font-size:9px;">
+            <div class="lg-pill rounded-xl p-2 flex justify-between"><span class="font-bold gts">1. 外滩建筑对称仰拍 (+16°)</span><span class="lg-pearl px-2 rounded-full font-bold">套用</span></div>
+            <div class="lg-pill rounded-xl p-2 flex justify-between"><span class="font-bold gts">2. 90° 拿铁三角俯拍 (2x)</span><span class="lg-pearl px-2 rounded-full font-bold">套用</span></div>
+          </div>
+          <div class="lg-pill rounded-xl py-1.5 text-center font-bold gts" style="font-size:9px;">📥 从「文件」导入恢复配方备份</div>
+        </div>`;
+      }
+      if (k === 'selfie_palm_countdown') {
+        centerHud += `<div class="absolute top-6 right-5 lg-jade px-2.5 py-1 rounded-xl font-bold gts" style="font-size:9px;">✋ 手掌已识别</div>
+          <div class="absolute inset-0 flex items-center justify-center"><span class="font-black gts tabular-nums" style="font-size:74px;">3</span></div>`;
+      }
+      if (k === 'selfie_rear_voice') {
+        centerHud += `<div class="absolute inset-x-5 top-1/2 -translate-y-1/2 lg-sheet rounded-3xl p-3 text-center space-y-1">
+          <div class="text-xs font-extrabold gts">🔊 后置盲拍 · 离线语音导航</div>
+          <div class="font-bold gts" style="font-size:10px;color:#A7F3D0;">“人物已居中，微仰一点，3-2-1”</div>
+        </div>`;
+      }
+      if (k === 'pro_full_monitor') {
+        centerHud += `<div class="absolute top-3 left-5 right-24 h-14 rounded-2xl zebra-bg opacity-85"></div>
+          <div class="lg-pill absolute top-2.5 right-2.5 rounded-2xl p-2" style="width:104px;">
+            <div class="flex justify-between mb-1"><span class="font-bold gts" style="font-size:8px;">RGB · RAW</span><span class="w-1.5 h-1.5 rounded-full bg-rose-400"></span></div>
+            <svg width="88" height="28" viewBox="0 0 88 28"><path d="M0 28 L15 16 L32 6 L54 12 L74 5 L88 28 Z" fill="rgba(52,211,153,0.45)" stroke="#6EE7B7" stroke-width="1"/></svg>
+          </div>`;
+      }
+      if (k === 'pro_dial_ruler') {
+        centerHud += `<div class="absolute top-10 left-1/2 -translate-x-1/2 w-26 h-26 rounded-full border-2 border-white overflow-hidden shadow-2xl flex items-center justify-center" style="width:104px;height:104px;background:#064e3b;">
+          <div class="w-14 h-14 rounded-full border-2 border-emerald-300 bg-rose-400/80 flex items-center justify-center"><span class="font-mono font-extrabold gts" style="font-size:8px;">2.5x 峰值放大</span></div>
+        </div>`;
+      }
+      if (k === 'top_quick_tray') {
+        centerHud += `<div class="absolute inset-x-2.5 top-1.5 lg-sheet rounded-[24px] p-2.5 space-y-1.5 z-30" style="font-size:8.5px;">
+          <div class="grid grid-cols-3 gap-1 text-center font-bold">
+            <span class="lg-pearl py-1 rounded-lg">九宫格</span><span class="lg-pill py-1 rounded-lg gts">黄金螺旋 ↻</span><span class="lg-pill py-1 rounded-lg gts">建筑透视</span>
+            <span class="lg-pill py-1 rounded-lg gts">对角三角</span><span class="lg-pill py-1 rounded-lg gts">边缘标尺</span><span class="lg-pill py-1 rounded-lg gts">无网格</span>
+          </div>
+          <div class="grid grid-cols-5 gap-1 text-center font-bold">
+            <span class="lg-pill py-1 rounded-lg gts">⚡自动</span><span class="lg-pearl py-1 rounded-lg">⏱️3s</span><span class="lg-pearl py-1 rounded-lg">◎实况</span><span class="lg-pearl py-1 rounded-lg">水平开</span><span class="lg-pill py-1 rounded-lg gts">48MP</span>
+          </div>
+          <div class="lg-pill rounded-lg px-2 py-1 flex justify-between font-mono font-bold gts"><span>☀️ 曝光 EV</span><span>-2 ····|···· +2 (0.0)</span></div>
+        </div>`;
+      }
+
+      // Zone D Bottom Context Strip
+      let zoneD = `<div class="px-2.5 flex justify-center items-center gap-1.5 z-20 shrink-0" style="min-height:50px;">
+        <div class="lg-pill rounded-full p-0.5 flex gap-1" style="font-size:9px;">
+          <span class="w-6 h-6 rounded-full flex items-center justify-center font-bold gts">.5</span>
+          <span class="w-6 h-6 rounded-full flex items-center justify-center font-bold gts">1</span>
+          <span class="lg-pearl w-6 h-6 rounded-full flex items-center justify-center font-extrabold">2x</span>
+          <span class="w-6 h-6 rounded-full flex items-center justify-center font-bold gts">3</span>
+        </div>
+        <span class="${(sceneType==='food'||sceneType==='pet_macro')?'lg-pearl':'lg-pill gts'} px-2 py-1 rounded-full font-bold" style="font-size:8.5px;">🔒微距</span>
+        <span class="lg-pill px-2 py-1 rounded-full font-bold tabular-nums gts" style="font-size:8.5px;">EV 0.0</span>
+      </div>`;
+
+      if (isFriendLock) zoneD = `<div class="py-1.5 z-20 text-center"><span class="lg-pearl px-3.5 py-1 rounded-full font-extrabold" style="font-size:9.5px;">🔒 已防误触锁定 · 长按 1.5s 解锁</span></div>`;
+      if (k === 'selfie_front_ring') zoneD = `<div class="py-1.5 z-20 flex justify-center gap-1" style="font-size:8.5px;"><span class="lg-pill px-2 py-1 rounded-full font-bold gts">冷白冰透</span><span class="lg-pearl px-2.5 py-1 rounded-full font-extrabold">💡 暖阳奶油</span><span class="lg-pill px-2 py-1 rounded-full font-bold gts">蜜桃柔粉</span></div>`;
+      if (k === 'ref_library_drawer') zoneD = `<div class="mx-2 mb-1 lg-sheet rounded-2xl p-2 space-y-1 z-20" style="font-size:8.5px;"><div class="flex justify-between"><span class="font-extrabold gts">全题材构图库 (12)</span><span class="lg-pearl px-2 py-0.5 rounded-full font-extrabold">+ 导入网图</span></div><div class="grid grid-cols-3 gap-1"><div class="lg-pearl p-1 rounded-lg font-bold">全身显腿长</div><div class="lg-pill p-1 rounded-lg font-bold gts">建筑仰拍</div><div class="lg-pill p-1 rounded-lg font-bold gts">90°俯拍</div></div></div>`;
+      if (k === 'ref_tuner_workbench') zoneD = `<div class="mx-2 mb-1 lg-sheet rounded-2xl p-2 space-y-1 z-20" style="font-size:8.5px;"><div class="flex gap-1"><span class="lg-pearl px-2 py-0.5 rounded-full font-extrabold">主体轮廓</span><span class="lg-pill px-2 py-0.5 rounded-full font-bold gts">建筑结构线</span><span class="lg-pill px-2 py-0.5 rounded-full font-bold gts">原图半透明</span></div><div class="flex justify-between gts font-mono"><span>疏密/透明度 65% ──●─</span><span class="lg-pearl px-2 rounded-full font-sans font-bold">★存配方</span></div></div>`;
+      if (k === 'pro_dial_ruler') zoneD = `<div class="mx-2 mb-1 lg-sheet rounded-2xl p-2 space-y-0.5 z-20 text-center" style="font-size:9px;"><div class="flex justify-between font-bold gts"><span>🌷 MF 手动对焦</span><span class="tabular-nums">0.28m (峰值联动)</span></div><div class="font-mono tracking-widest gts">| · · | · <span class="lg-pearl px-1 rounded">●</span> · | · · ∞</div></div>`;
+      if (k === 'pro_wb_exposure_dial') zoneD = `<div class="mx-2 mb-1 lg-sheet rounded-2xl p-2 space-y-1 z-20 text-center" style="font-size:8.5px;"><div class="flex justify-between font-bold gts"><span>ISO 100 · 1/500s</span><span class="lg-pearl px-2 rounded-full">WB 5200K ☀️</span></div><div class="flex justify-center gap-1.5 gts"><span class="lg-pearl px-1.5 rounded">☀️日光</span><span>☁️阴天</span><span>💡钨丝</span><span>2800K──●──7500K</span></div></div>`;
+      if (k === 'pro_film_drawer') zoneD = `<div class="mx-2 mb-1 lg-sheet rounded-2xl p-2 space-y-1 z-20" style="font-size:8.5px;"><div class="grid grid-cols-3 gap-1 text-center font-bold"><span class="lg-pill py-0.5 rounded gts">原色</span><span class="lg-pearl py-0.5 rounded">清透人像</span><span class="lg-pill py-0.5 rounded gts">山海风光</span><span class="lg-pill py-0.5 rounded gts">食欲暖调</span><span class="lg-pill py-0.5 rounded gts">街拍胶片</span><span class="lg-pill py-0.5 rounded gts">建筑黑白</span></div><div class="font-mono font-bold gts text-center">浓度 ───●─ 75% (零磨皮)</div></div>`;
+
+      return `
+        <div class="absolute inset-0 z-0">${bgSvg(sceneType)}</div>
+        <div class="lg-matte absolute inset-x-0 top-0 z-10 pointer-events-none" style="height:${topMatteH}px;border-bottom:1px solid rgba(255,255,255,0.4);"></div>
+        <div class="lg-matte absolute inset-x-0 bottom-0 z-10 pointer-events-none" style="height:${botMatteH}px;border-top:1px solid rgba(255,255,255,0.4);"></div>
+
+        ${renderTopBar({
+          aiOff: k === 'gesture_af_ae_split',
+          gazeDot: k === 'selfie_front_ring',
+          trayOpen: k === 'top_quick_tray',
+          liveCapturing: k === 'live_capturing',
+          rot90: isRot90,
+          ratio
+        })}
+
+        ${isFriendLock ? '<div style="height:40px;"></div>' : `
+          <div class="px-2 flex flex-col justify-center gap-1 z-20 shrink-0" style="height:42px;">
+            <div class="mx-auto lg-pill rounded-full p-0.5 flex gap-0.5" style="font-size:8.5px;">
+              <span class="${sceneType==='portrait'?'lg-pearl':'gts'} px-2 py-0.5 rounded-full font-bold">人像</span>
+              <span class="${sceneType==='arch'?'lg-pearl':'gts'} px-2 py-0.5 rounded-full font-bold">风光建筑</span>
+              <span class="${sceneType==='food'?'lg-pearl':'gts'} px-2 py-0.5 rounded-full font-bold">美食</span>
+              <span class="${sceneType==='pet_macro'?'lg-pearl':'gts'} px-2 py-0.5 rounded-full font-bold">宠物微距</span>
+            </div>
+            <div class="flex items-center justify-center gap-1">
+              <span class="${isAligned?'lg-jade':'lg-pill'} px-2.5 py-0.5 rounded-full font-semibold truncate gts" style="font-size:9px;max-width:220px;">${hint}</span>
+              ${k==='coach_arch'?'<span class="lg-pearl px-1.5 py-0.5 rounded-full font-extrabold" style="font-size:8px;">-0.5EV</span>':''}
+            </div>
+          </div>`}
+
+        <div class="relative flex-1 z-20 pointer-events-none">${centerHud}</div>
+        ${k==='selfie_front_ring'?'<div class="absolute inset-0 z-20 pointer-events-none rounded-[36px]" style="border:18px solid rgba(255,224,189,0.88);box-shadow:inset 0 0 24px rgba(255,224,189,0.95);"></div>':''}
+        ${zoneD}
+        ${renderDock({ mode: isSelfie?'selfie':isPro?'pro':'coach', aligned: isAligned||isFriendLock, friendLock: isFriendLock, rot90: isRot90 })}
+        ${renderRedlines()}
+      `;
+    }
+
+    function buildPhoneCard(scr, modal = false) {
+      const scaleStyle = (!modal && uiState.compactScale)
+        ? 'transform:scale(0.84);transform-origin:top center;margin-bottom:-104px;'
+        : '';
+      return `
+        <div style="${scaleStyle}">
+          <div class="rounded-[45px] p-[8px] shadow-xl mx-auto" style="width:332px;background:linear-gradient(145deg,#f8fafc,#cbd5e1 50%,#e2e8f0);border:1px solid #FFFFFF;">
+            <div class="rounded-[38px] p-[2px]" style="background:#0f172a;">
+              <div class="relative overflow-hidden flex flex-col justify-between text-white" style="width:312px;height:668px;border-radius:36px;background:#1e293b;">
+                ${renderInterior(scr)}
+              </div>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function renderAtlas() {
+      const targetGroups = GROUPS.filter(g => g.id !== 'all' && (uiState.filterGroup === 'all' || uiState.filterGroup === g.id));
+      document.getElementById('atlasContainer').innerHTML = targetGroups.map(grp => {
+        const list = SCREENS.filter(s => s.group === grp.id);
+        return `
+          <section class="space-y-3">
+            <div class="flex items-center justify-between border-b border-[var(--border)] pb-2">
+              <h2 class="text-sm sm:text-base font-extrabold text-[var(--foreground)]">${grp.title}</h2>
+              <span class="text-xs text-[var(--muted-foreground)]">点击任意手机画板可 1:1 放大查看组件规格</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-5">
+              ${list.map(scr => `
+                <div onclick="openModal('${scr.code}')" class="bg-[var(--card)] border border-[var(--border)] hover:border-sky-400 rounded-3xl p-3 flex flex-col items-center cursor-pointer transition shadow-sm hover:shadow-md">
+                  <div class="w-full flex items-center justify-between mb-2 px-1">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="px-2 py-0.5 rounded-md text-xs font-mono font-extrabold bg-sky-500/15 text-sky-600 shrink-0">${scr.code}</span>
+                      <span class="text-xs font-bold truncate text-[var(--foreground)]">${scr.title}</span>
+                    </div>
+                    <span class="text-xs text-[var(--muted-foreground)] shrink-0">放大 ↗</span>
+                  </div>
+                  ${buildPhoneCard(scr, false)}
+                </div>
+              `).join('')}
+            </div>
+          </section>`;
+      }).join('');
+    }
+
+    function openModal(code) {
+      const scr = SCREENS.find(s => s.code === code);
+      if (!scr) return;
+      document.getElementById('modalCode').textContent = `画板编号 ${scr.code}`;
+      document.getElementById('modalTitle').textContent = scr.title;
+      document.getElementById('modalTokens').textContent = scr.tokens;
+      document.getElementById('modalSpecs').innerHTML = scr.specs.map(sp => `<li>${sp}</li>`).join('');
+      document.getElementById('modalPhoneHost').innerHTML = buildPhoneCard(scr, true);
+      document.getElementById('detailModal').classList.remove('hidden');
+    }
+    function closeModal() { document.getElementById('detailModal').classList.add('hidden'); }
+
+    renderFilterBar();
+    renderAtlas();
+  </script>
+</body>
+</html>

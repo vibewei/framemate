@@ -2,8 +2,19 @@
 
 专为 **Windows 开发电脑 + iPhone 真机（无 Mac）+ 永久 $0 零账单** 打造的全题材辅助拍照相机。
 
-- 📘 **完整产品需求与技术架构终版蓝图 (V3.3)**：[docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md)
-- ⚙️ **GitHub Actions 免费云端 iOS 无签名包构建流水线**：[.github/workflows/build-ios-dev-client.yml](./.github/workflows/build-ios-dev-client.yml)
+## 标准工程与设计规范文档库（Single Source of Truth）
+
+任何功能开发、UI 调整与代码合入均严格遵循以下四份基线规范：
+
+| 规范文档 | 核心内容与约束边界 |
+| :--- | :--- |
+| 📘 [**产品需求与技术架构蓝图 (V3.3)**](./docs/ARCHITECTURE.md) | 四大拍摄题材矩阵、`AI ✨` 可插拔双层架构、GPU 着色管线顺序、双轨零成本构建架构 |
+| 🛠️ [**标准研发流程与代码架构规范 (V1.0)**](./docs/ENGINEERING_WORKFLOW.md) | 6 步标准研发闭环、分支与 PR 制度、CI 质量门禁与按需打包分离、单文件体积与纯函数解耦红线 |
+| 🎨 [**UI 视觉系统与交互设计标准 (V2.2)**](./docs/UI_DESIGN_SYSTEM.md) | 冰晶白透液态玻璃材质令牌、5 区人体工学栅格、`44pt` 热区、`tabular-nums` 等宽数字及 42 张全产品界面基线清单 |
+| 📱 [**全产品 42 张可交互 UI 效果图总览画板 (V4.0)**](./docs/ui-atlas.html) | 浏览器直开可交互画板：涵盖启动权限、全题材导拍、◎实况照片、叠图配方、自拍、PRO拨盘、内置相册与 4 屏完整设置页 (`A1~H6`) |
+| ✅ [**自动化测试分级与真机验收标准 (V1.0)**](./docs/QA_AND_TEST_STANDARD.md) | L1 静态编译门禁、L2 Jest 核心算法必测用例清单、L3 iPhone 真机 12 项上线验收核对表 (DoD) |
+
+- ⚙️ **GitHub Actions 云端 iOS 无签名包构建流水线**：[.github/workflows/build-ios-dev-client.yml](./.github/workflows/build-ios-dev-client.yml)
 
 ## 已落地核心特性（阶段一底座）
 
