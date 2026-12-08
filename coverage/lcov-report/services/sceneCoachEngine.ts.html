@@ -1,0 +1,640 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for services/sceneCoachEngine.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../prettify.css" />
+    <link rel="stylesheet" href="../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../index.html">All files</a> / <a href="index.html">services</a> sceneCoachEngine.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">79.71% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>55/69</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">71.56% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>73/102</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>2/2</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">80.59% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>54/67</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line medium'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import { ImuOrientationState } from '../sensors/useImuOrientation';
+import { ConcreteSceneCategory, ShotRecipe } from '../types/camera';
+&nbsp;
+export interface CoachingEvaluation {
+  effectiveScene: ConcreteSceneCategory;
+  isPoseAndAngleAligned: boolean;
+  isNearAligned: boolean;
+  headlineHint: string;
+  evSuggestion: number | null; // Smart EV rescue hint (e.g., -0.7 for sky highlight protection)
+  targetAutoZoom: number | null; // Lossless auto-zoom servo target (capped &lt;= 2.5x)
+  shouldAutoWakePeaking: boolean;
+}
+&nbsp;
+/**
+ * Evaluates current camera telemetry &amp; active recipe.
+ * Strictly honors the `aiEnabled` switch:
+ * - When `aiEnabled === false` (0-AI Pure Tool Mode): zero inference/auto-servo overhead, pure geometric level status.
+ * - When `aiEnabled === true` (Local Offline Smart Boost): multi-scene angle coaching, lossless auto-zoom target, &amp; EV advice.
+ */
+export function evaluateSceneCoaching(params: {
+  aiEnabled: boolean;
+  autoServoEnabled: boolean;
+  manualZoomOverride: boolean;
+  sceneCategory: 'auto' | ConcreteSceneCategory;
+  detectedAutoScene: ConcreteSceneCategory;
+  activeRecipe: ShotRecipe | null;
+  hasImportedRef: boolean;
+  currentZoom: number;
+  currentEv: number;
+  imu: ImuOrientationState;
+}): CoachingEvaluation {
+  const {
+    aiEnabled,
+    autoServoEnabled,
+    manualZoomOverride,
+    sceneCategory,
+    detectedAutoScene,
+    activeRecipe,
+    hasImportedRef,
+    currentZoom,
+    currentEv,
+    imu,
+  } = params;
+&nbsp;
+  // Determine active scene (if AI off, never auto-hop scenes)
+  let effectiveScene: ConcreteSceneCategory =
+    sceneCategory === 'auto'
+      ? aiEnabled
+        ? inferSceneFromPitchHeuristic(imu, detectedAutoScene)
+        : detectedAutoScene
+      : sceneCategory;
+&nbsp;
+  if (activeRecipe) {
+    effectiveScene = activeRecipe.category;
+  }
+&nbsp;
+  const targetPitch = activeRecipe?.targetPitchDeg;
+  const rollOk = imu.isFlatLay
+    ? Math.hypot(imu.flatLayOffsetX, imu.flatLayOffsetY) &lt; 0.045
+    : Math.abs(imu.rollTiltDeg) &lt;= 1.6;
+  const rollNear = imu.isFlatLay
+    ? Math.hypot(imu.flatLayOffsetX, imu.flatLayOffsetY) &lt; 0.09
+    : Math.abs(imu.rollTiltDeg) &lt;= 3.8;
+&nbsp;
+  const pitchDiff = typeof targetPitch === 'number' ? imu.pitchDeg - targetPitch : 0;
+  const pitchOk = typeof targetPitch === 'number' ? Math.abs(pitchDiff) &lt;= 5.5 : true;
+  const pitchNear = typeof targetPitch === 'number' ? Math.abs(pitchDiff) &lt;= 11 : true;
+&nbsp;
+  const isPoseAndAngleAligned = rollOk &amp;&amp; pitchOk;
+  const isNearAligned = !isPoseAndAngleAligned &amp;&amp; rollNear &amp;&amp; pitchNear;
+&nbsp;
+  // Pure Tool Mode (`AI 关`): lightweight pure level/template feedback only
+  if (!aiEnabled) {
+    let pureHint = '纯工具模式 · 零 AI 省电运行中';
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (imu.isFlatLay) {
+<span class="cstat-no" title="statement not covered" >      pureHint = rollOk ? '⊕ 90° 俯拍双十字已水平对齐' : '移动手机使双十字准星重合';</span>
+    } else if (!rollOk) {
+      pureHint = imu.rollTiltDeg &gt; 0 ? '↺ 手机向左微倾扶平地平线' : <span class="branch-1 cbranch-no" title="branch not covered" >'↻ 手机向右微倾扶平地平线';</span>
+    } else <span class="missing-if-branch" title="if path not taken" >I</span>if (activeRecipe &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >!pitchOk </span>&amp;&amp; <span class="branch-2 cbranch-no" title="branch not covered" >typeof targetPitch === 'number')</span> {
+<span class="cstat-no" title="statement not covered" >      pureHint =</span>
+        pitchDiff &lt; 0
+          ? `↑ 镜头稍微上仰至 ${targetPitch &gt; 0 ? '+' : ''}${targetPitch}°`
+          : `↓ 镜头稍微下俯至 ${targetPitch}°`;
+    } else <span class="missing-if-branch" title="if path not taken" >I</span>if (activeRecipe || hasImportedRef) {
+<span class="cstat-no" title="statement not covered" >      pureHint = '✓ 水平与机位倾角已就位';</span>
+    }
+&nbsp;
+    return {
+      effectiveScene,
+      isPoseAndAngleAligned,
+      isNearAligned,
+      headlineHint: pureHint,
+      evSuggestion: null,
+      targetAutoZoom: null,
+      shouldAutoWakePeaking: false,
+    };
+  }
+&nbsp;
+  // Smart Offline AI Boost Mode (`AI 开 ✨`)
+  let headlineHint = '✨ 构图与水平已对齐，可随时抓拍';
+  let evSuggestion: number | null = null;
+  let targetAutoZoom: number | null = null;
+  let shouldAutoWakePeaking = false;
+&nbsp;
+  // Lossless Auto-Zoom Servo (capped at 2.5x lossless range, only when phone is held steady and user hasn't overridden)
+  if (autoServoEnabled &amp;&amp; !manualZoomOverride &amp;&amp; imu.isDeviceSteady) {
+    if (activeRecipe &amp;&amp; Math.abs(currentZoom - activeRecipe.recommendedZoom) &gt;= 0.4) {
+      targetAutoZoom = Math.min(2.5, activeRecipe.recommendedZoom);
+    } else if (effectiveScene === 'food_stilllife' &amp;&amp; currentZoom &lt; 1.8 &amp;&amp; !activeRecipe) {
+      // Automatically glide to 2x in food mode to eliminate wide-angle plate distortion
+      targetAutoZoom = 2.0;
+    }
+  }
+&nbsp;
+  // Domain-specific smart guidance
+  if (effectiveScene === 'architecture_landscape') {
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (!rollOk) {
+<span class="cstat-no" title="statement not covered" >      headlineHint =</span>
+        imu.rollTiltDeg &gt; 0 ? '↺ 向左微旋扶正建筑垂直轴线' : '↻ 向右微旋扶正天际线水平';
+    } else if (imu.pitchDeg &gt; 12 &amp;&amp; currentEv &gt; -0.2) {
+      headlineHint = '🏛️ 仰拍建筑透视线已激活 · 建议 -0.5 EV 保天空云层';
+      evSuggestion = -0.5;
+    } else <span class="missing-if-branch" title="else path not taken" >E</span>{
+<span class="cstat-no" title="statement not covered" >      headlineHint = '🏛️ 建筑水平与透视对称轴已对齐';</span>
+    }
+  } else if (effectiveScene === 'food_stilllife') {
+    if (imu.isFlatLay) {
+      headlineHint = rollOk
+        ? <span class="branch-0 cbranch-no" title="branch not covered" >'☕ 90° 垂直桌面俯拍已锁定 · 2x 无畸变'</span>
+        : '⊕ 平移手机让中央双十字准星完全重合';
+    } else if (Math.abs(imu.pitchDeg + 45) &lt;= 7) {
+      headlineHint = '🥐 已锁定 -45° 黄金立体食欲角';
+    } else <span class="cstat-no" title="statement not covered" ><span class="missing-if-branch" title="else path not taken" >E</span>if (imu.pitchDeg &gt; -32) {</span>
+<span class="cstat-no" title="statement not covered" >      headlineHint = '↓ 镜头微俯至 -45° 美食角，或平放拍 90° 俯视图';</span>
+    } else {
+<span class="cstat-no" title="statement not covered" >      headlineHint = '☕ 餐盘靠近中央构图框，已锁定物理镜头防乱跳';</span>
+    }
+  } else if (effectiveScene === 'pet_macro') {
+    shouldAutoWakePeaking = true;
+    if (imu.pitchDeg &lt; -18 &amp;&amp; activeRecipe?.id === 'tpl_pet_eye_level') {
+      headlineHint = '🐾 手机放低至猫狗眼睛齐平高度，等待看镜头抓拍';
+    } else <span class="missing-if-branch" title="else path not taken" >E</span>{
+<span class="cstat-no" title="statement not covered" >      headlineHint = '🌸 微距物理镜头已锁死 · 局部峰值对焦已自动唤醒';</span>
+    }
+  } else {
+    // Portrait
+    <span class="missing-if-branch" title="if path not taken" >I</span>if (!rollOk) {
+<span class="cstat-no" title="statement not covered" >      headlineHint = '↺ 先扶平地平线（±4° 内出片也会自动微旋扶正）';</span>
+    } else if (imu.pitchDeg &lt; -7) {
+      headlineHint = '↓ 当前俯拍易显矮 · 请蹲低并将镜头微仰 +5° 显腿长';
+    } else <span class="missing-if-branch" title="if path not taken" >I</span>if (!pitchOk &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >typeof targetPitch === 'number')</span> {
+<span class="cstat-no" title="statement not covered" >      headlineHint =</span>
+        pitchDiff &lt; 0
+          ? `↑ 镜头稍微抬高上仰至 +${targetPitch}°`
+          : `↓ 镜头稍微压低至 ${targetPitch}°`;
+    } else if (currentEv &lt; 0.2 &amp;&amp; activeRecipe?.id === 'tpl_portrait_cafe_half') {
+      headlineHint = '☀️ 窗边逆光人像可微提 +0.4 EV 提亮面部肤色';
+      evSuggestion = 0.4;
+    } else {
+      headlineHint = '✨ 人像姿态框与显高仰角已对齐 · 防闭眼监看就绪';
+    }
+  }
+&nbsp;
+  return {
+    effectiveScene,
+    isPoseAndAngleAligned,
+    isNearAligned,
+    headlineHint,
+    evSuggestion,
+    targetAutoZoom,
+    shouldAutoWakePeaking,
+  };
+}
+&nbsp;
+/**
+ * Zero-cost IMU pitch heuristic in Expo Go (seamlessly upgraded to Apple Vision VNClassifyImageRequest in Track B)
+ */
+function inferSceneFromPitchHeuristic(
+  imu: ImuOrientationState,
+  fallback: ConcreteSceneCategory
+): ConcreteSceneCategory {
+  <span class="missing-if-branch" title="else path not taken" >E</span>if (imu.pitchDeg &lt; -36) return 'food_stilllife';
+<span class="cstat-no" title="statement not covered" >  if (imu.pitchDeg &gt; 13) <span class="cstat-no" title="statement not covered" >return 'architecture_landscape';</span></span>
+<span class="cstat-no" title="statement not covered" >  return fallback;</span>
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-08T12:43:25.878Z
+            </div>
+        <script src="../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../sorter.js"></script>
+        <script src="../block-navigation.js"></script>
+    </body>
+</html>
+    
