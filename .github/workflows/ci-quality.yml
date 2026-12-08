@@ -1,0 +1,40 @@
+name: CI Quality Gate (TypeScript + Jest Unit Tests + iOS Bundle Check)
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'docs/**'
+      - '**.md'
+
+jobs:
+  quality-gate:
+    name: L1 & L2 Fast Quality Gate (~35s)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: L1 - TypeScript Strict Typecheck
+        run: npm run typecheck
+
+      - name: L2 - Core Algorithm Jest Unit Tests
+        run: npm test -- --ci
+
+      - name: L1 - Expo iOS Metro Bundle Export Verification
+        run: |
+          npx expo export --platform ios --output-dir .expo-ci-verify
+          rm -rf .expo-ci-verify
