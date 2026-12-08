@@ -3,13 +3,8 @@ name: Build iOS Custom Dev Client (Unsigned IPA for Windows Free Sideload)
 on:
   workflow_dispatch:
   push:
-    branches:
-      - main
-    paths:
-      - 'package.json'
-      - 'app.json'
-      - 'modules/**'
-      - '.github/workflows/build-ios-dev-client.yml'
+    tags:
+      - 'v*'
 
 jobs:
   build-unsigned-ios:
