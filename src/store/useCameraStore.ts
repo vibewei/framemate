@@ -16,43 +16,13 @@ import {
   SpiralOrientation,
 } from '../types/camera';
 import { BUILT_IN_RECIPES } from '../templates/builtInTemplates';
+import {
+  detectClosestAspectRatio,
+  opticalZoomToNormalized,
+} from '../utils/aspectRatio';
+import { mergeRecipesIdempotent } from '../utils/recipeBackup';
 
-export function detectClosestAspectRatio(width: number, height: number): AspectRatioOption {
-  if (!width || !height) return '4:3';
-  // Normalize to portrait ratio (shortSide / longSide)
-  const shortSide = Math.min(width, height);
-  const longSide = Math.max(width, height);
-  const ratio = shortSide / longSide;
-
-  const candidates: { key: AspectRatioOption; val: number }[] = [
-    { key: '1:1', val: 1.0 },
-    { key: '4:3', val: 3 / 4 }, // 0.75
-    { key: '3:2', val: 2 / 3 }, // 0.667
-    { key: '16:9', val: 9 / 16 }, // 0.5625
-  ];
-
-  let best = candidates[1];
-  let minDiff = Math.abs(ratio - best.val);
-  for (const c of candidates) {
-    const diff = Math.abs(ratio - c.val);
-    if (diff < minDiff) {
-      minDiff = diff;
-      best = c;
-    }
-  }
-  return best.key;
-}
-
-/**
- * Maps human optical focal multipliers (0.5x / 1x / 2x / 3x) to expo-camera's normalized 0..1 zoom
- */
-export function opticalZoomToNormalized(optical: number): number {
-  if (optical <= 0.5) return 0;
-  if (optical <= 1) return 0;
-  if (optical <= 2) return 0.16;
-  if (optical <= 3) return 0.32;
-  return Math.min(0.65, (optical - 1) * 0.16);
-}
+export { detectClosestAspectRatio, opticalZoomToNormalized };
 
 interface CameraStoreState {
   // Core Mode & Plug-in AI Switch
@@ -466,11 +436,9 @@ export const useCameraStore = create<CameraStoreState>()(
         })),
 
       importCustomRecipesJson: (recipes) =>
-        set((s) => {
-          const existingIds = new Set(s.customRecipes.map((r) => r.id));
-          const fresh = recipes.filter((r) => r && r.id && !existingIds.has(r.id));
-          return { customRecipes: [...fresh, ...s.customRecipes] };
-        }),
+        set((s) => ({
+          customRecipes: mergeRecipesIdempotent(s.customRecipes, recipes),
+        })),
     }),
     {
       name: 'framemate-camera-storage-v1',

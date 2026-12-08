@@ -2,6 +2,11 @@ import { useEffect, useRef, useState } from 'react';
 import { Platform } from 'react-native';
 import { DeviceMotion } from 'expo-sensors';
 import * as Haptics from 'expo-haptics';
+import {
+  CardinalRotationDeg,
+  computeSkyUpVectorFromEuler,
+  solveImuPoseFromSkyVector,
+} from '../utils/imuMath';
 
 export interface ImuOrientationState {
   /** Camera optical pitch: -90° (flat-lay downward), -45° (food angle), 0° (level horizon), +15° (looking up at building) */
@@ -40,7 +45,7 @@ export function useImuOrientation(enabled: boolean = true): ImuOrientationState 
   const smoothUx = useRef(0);
   const smoothUy = useRef(1);
   const smoothUz = useRef(0);
-  const currentCardinalRef = useRef<0 | 90 | -90 | 180>(0);
+  const currentCardinalRef = useRef<CardinalRotationDeg>(0);
   const wasLevelRef = useRef(false);
   const steadySinceRef = useRef<number>(Date.now());
   const lastHapticAtRef = useRef<number>(0);
@@ -66,52 +71,21 @@ export function useImuOrientation(enabled: boolean = true): ImuOrientationState 
           const { beta, gamma } = packet.rotation;
           if (typeof beta !== 'number' || typeof gamma !== 'number') return;
 
-          // Compute 3D sky-up unit vector in device coordinates from Euler (beta, gamma)
-          // Gimbal-lock free across portrait, landscape, and -90° flat-lay!
-          const rawUx = -Math.cos(beta) * Math.sin(gamma);
-          const rawUy = Math.sin(beta);
-          const rawUz = Math.cos(beta) * Math.cos(gamma);
+          const raw = computeSkyUpVectorFromEuler(beta, gamma);
 
           // Low-pass exponential smoothing (alpha = 0.22)
           const alpha = 0.22;
-          smoothUx.current += alpha * (rawUx - smoothUx.current);
-          smoothUy.current += alpha * (rawUy - smoothUy.current);
-          smoothUz.current += alpha * (rawUz - smoothUz.current);
+          smoothUx.current += alpha * (raw.ux - smoothUx.current);
+          smoothUy.current += alpha * (raw.uy - smoothUy.current);
+          smoothUz.current += alpha * (raw.uz - smoothUz.current);
 
-          const ux = smoothUx.current;
-          const uy = smoothUy.current;
-          const uz = Math.max(-1, Math.min(1, smoothUz.current));
-
-          // Camera optical axis pitch (-90° = straight down at table, 0° = horizon, +20° = skyward)
-          const pitchDeg = -Math.asin(uz) * RAD_TO_DEG;
-          const isFlatLay = pitchDeg < -76;
-
-          // Screen-plane gravity angle for UI icon rotation & horizon roll tilt
-          let rollTiltDeg = 0;
-          let nextCardinal = currentCardinalRef.current;
-
-          if (!isFlatLay) {
-            const screenAngleDeg = Math.atan2(ux, uy) * RAD_TO_DEG; // 0 = portrait, ±90 = landscape, ±180 = upside down
-
-            // Hysteresis of 15° around 45° boundaries prevents icon jitter at diagonal angles
-            const diffFromCurrent = normalizeAngle180(screenAngleDeg - currentCardinalRef.current);
-            if (Math.abs(diffFromCurrent) > 57) {
-              if (screenAngleDeg > 45 && screenAngleDeg <= 135) {
-                nextCardinal = -90;
-              } else if (screenAngleDeg < -45 && screenAngleDeg >= -135) {
-                nextCardinal = 90;
-              } else if (Math.abs(screenAngleDeg) > 135) {
-                nextCardinal = 180;
-              } else {
-                nextCardinal = 0;
-              }
-              currentCardinalRef.current = nextCardinal;
-            }
-
-            const targetScreenAxis =
-              nextCardinal === -90 ? 90 : nextCardinal === 90 ? -90 : nextCardinal;
-            rollTiltDeg = normalizeAngle180(screenAngleDeg - targetScreenAxis);
-          }
+          const solved = solveImuPoseFromSkyVector(
+            smoothUx.current,
+            smoothUy.current,
+            smoothUz.current,
+            currentCardinalRef.current
+          );
+          currentCardinalRef.current = solved.uiIconRotationDeg;
 
           // Check angular velocity for steadiness (anti-shake & Auto-Zoom damping)
           const rr = packet.rotationRate;
@@ -124,26 +98,16 @@ export function useImuOrientation(enabled: boolean = true): ImuOrientationState 
           }
           const isDeviceSteady = now - steadySinceRef.current > 350;
 
-          const isLevelLocked = isFlatLay
-            ? Math.hypot(ux, uy) < 0.035
-            : Math.abs(rollTiltDeg) <= 0.8;
-
           // Subtle Taptic micro-tick when locking onto 0° level (throttled to avoid buzz spam)
-          if (isLevelLocked && !wasLevelRef.current && now - lastHapticAtRef.current > 900) {
+          if (solved.isLevelLocked && !wasLevelRef.current && now - lastHapticAtRef.current > 900) {
             lastHapticAtRef.current = now;
             Haptics.selectionAsync().catch(() => {});
           }
-          wasLevelRef.current = isLevelLocked;
+          wasLevelRef.current = solved.isLevelLocked;
 
           if (isMounted) {
             setState({
-              pitchDeg: Number(pitchDeg.toFixed(1)),
-              rollTiltDeg: Number(rollTiltDeg.toFixed(1)),
-              uiIconRotationDeg: nextCardinal,
-              isFlatLay,
-              flatLayOffsetX: Number(ux.toFixed(3)),
-              flatLayOffsetY: Number(uy.toFixed(3)),
-              isLevelLocked,
+              ...solved,
               isDeviceSteady,
               sensorAvailable: true,
             });
@@ -161,9 +125,4 @@ export function useImuOrientation(enabled: boolean = true): ImuOrientationState 
   }, [enabled]);
 
   return state;
-}
-
-function normalizeAngle180(deg: number): number {
-  let a = ((deg + 180) % 360 + 360) % 360 - 180;
-  return a;
 }
